@@ -1,0 +1,817 @@
+{
+ "issue": "11",
+ "date": "2026-11-29",
+ "window_label": "23 \u2013 29 November 2026",
+ "generated": "2026-12-01",
+ "counts": {
+  "news": 326,
+  "papers": 233,
+  "clusters": 22,
+  "radar": 7
+ },
+ "picked": {
+  "buzz": [
+   {
+    "title": "Neuralink Wins FDA Approval to Launch Pivotal Brain Implant Trial in ALS Patients - BigGo Finance",
+    "clean": "Neuralink Wins FDA Approval to Launch Pivotal Brain Implant Trial in ALS Patients",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1RaS1CelVSYWtxYU9RVk45eDl6emJScEpicWo1cWNzUzlBWFBEVVpXb3JWa0FFQjFYOVFNYTFvYVV2bVhoU0J0RDgxU2N2ZWZDV1psd1p2Z3lqM2pTd2xZaEQwQ2NGR0h1aEwwV3c2Sk85bC1FY3c?oc=5",
+    "source": "BigGo Finance",
+    "desc": " Neuralink Wins FDA Approval to Launch Pivotal Brain Implant Trial in ALS Patients &nbsp;&nbsp; BigGo Finance ",
+    "date": "2026-11-26",
+    "cat": "drugs",
+    "n_outlets": 7,
+    "outlets": [
+     "BASENOR - Tesla Accessories",
+     "BigGo Finance",
+     "Dataconomy",
+     "Engadget",
+     "MobiHealthNews",
+     "Neuralink"
+    ]
+   },
+   {
+    "title": "FDA Approves Bezuclastinib Plus Sunitinib for GIST After Imatinib - The American Journal of Managed Care",
+    "clean": "FDA Approves Bezuclastinib Plus Sunitinib for GIST After Imatinib",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOU1AteFdoOXZMU3l1Um1KcjBkQ1p5aXNTZTB4ZF9fOHRRa0U1aFZ4RWtJV1FfVnBPSThCUTJIa3ctSFhVdklFMmxvcGxLQTlaRWI4b3JWbW9IbjNLRTRWcS1DTWkzZXNlaFI0RVZDODZTTmZ6bVZvby10X3lacXZfWVN1SzRTVXVDYmFiNHZDOTVTYWx3VHc?oc=5",
+    "source": "The American Journal of Managed Care",
+    "desc": " FDA Approves Bezuclastinib Plus Sunitinib for GIST After Imatinib &nbsp;&nbsp; The American Journal of Managed Care ",
+    "date": "2026-11-26",
+    "cat": "drugs",
+    "n_outlets": 6,
+    "outlets": [
+     "OncLive",
+     "Oncology News Central",
+     "Pharmacy Times",
+     "Targeted Onc",
+     "The ASCO Post",
+     "The American Journal of Managed Care"
+    ]
+   },
+   {
+    "title": "FDA Approves the First New Hormone Therapy for Early-Stage Breast Cancer in More Than 20 Years - NewBeauty",
+    "clean": "FDA Approves the First New Hormone Therapy for Early-Stage Breast Cancer in More Than 20 Years",
+    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOYTNEcGlXY1BFZTlHRFhQcG1Jb1hrdEtTTDlwSFJyOVcySkdheEhlamtZX1VsNC1KbDhNVFRiVlJ1YTBoVTBQTkhldkQtaWdYRTdzTGlZQTZVOW9EZFhvZ1l6V0ZacEtid2VxYlhXd3hqVWZ1bm5uSThWUnAwUjVKeVNTT1dMZw?oc=5",
+    "source": "NewBeauty",
+    "desc": " FDA Approves the First New Hormone Therapy for Early-Stage Breast Cancer in More Than 20 Years &nbsp;&nbsp; NewBeauty ",
+    "date": "2026-11-25",
+    "cat": "drugs",
+    "n_outlets": 6,
+    "outlets": [
+     "CNN",
+     "Cancer Health",
+     "NewBeauty",
+     "Oncology News Central",
+     "Targeted Onc",
+     "Wiregrass Daily News"
+    ]
+   },
+   {
+    "title": "FDA Approves New Medication, Giredestrant, for Early Stage ER-Positive/HER2-Negative Breast Cancer - Breast Cancer Research Foundation | BCRF",
+    "clean": "FDA Approves New Medication, Giredestrant, for Early Stage ER-Positive/HER2-Negative Breast Cancer",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORmRHX2FhT1J2TVZSczZvOF85Mks1bjR4eWwyQ3pub2FrSHhtVEV4Q0trV1hoWndhbWlxVDJFSF9UckdqUWVDMTllaEtrVmhTVEIxNmNBYU40NUZZZlN3eDBLUy16MDVXR1hsWGktQnRRTmJjSzJHUzRlbnp5aHRhMC1Ha2s0R2I1SHUxdGlmQndTNDJ3?oc=5",
+    "source": "Breast Cancer Research Foundation | BCRF",
+    "desc": " FDA Approves New Medication, Giredestrant, for Early Stage ER-Positive/HER2-Negative Breast Cancer &nbsp;&nbsp; Breast Cancer Research Foundation | BCRF ",
+    "date": "2026-11-23",
+    "cat": "drugs",
+    "n_outlets": 5,
+    "outlets": [
+     "Breast Cancer Research Foundation | BCRF",
+     "OncLive",
+     "Pharmacy Times",
+     "Targeted Onc",
+     "The ASCO Post"
+    ]
+   },
+   {
+    "title": "Uganda launches Africa's first trial of an mRNA Bundibugyo Ebola vaccine - Reuters",
+    "clean": "Uganda launches Africa's first trial of an mRNA Bundibugyo Ebola vaccine",
+    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPQ2VVd3Q2dmtEemNJeUY3RUwwaUF1VTc5cXRTaDdYdXB2SDZFczdaZTY0ZnlDUWI4MV9JSlZ1SjZmRkVzUFVRbXM0OWtwTWVMWXVjUUhHbXdxa2tORC15bENvNVBMT0M4WFZZWmx5QlFKOE1FS25iRWFMYnhSMmU2LWhQYVB2bDJ0djJhbjVYaHEzbGdzazhoSUFjbGdSVVFGd3NtQWl5M3VEYjBBU2lrX3VrMHdLSGg3SHZheWM0SXpkb08tc0MxdFhoMnZUdWp3TDVVNW1aRQ?oc=5",
+    "source": "Reuters",
+    "desc": " Uganda launches Africa's first trial of an mRNA Bundibugyo Ebola vaccine &nbsp;&nbsp; Reuters ",
+    "date": "2026-11-27",
+    "cat": "virology",
+    "n_outlets": 5,
+    "outlets": [
+     "3News",
+     "Al Jazeera",
+     "Reuters",
+     "TRT World",
+     "Xinhua"
+    ]
+   },
+   {
+    "title": "FDA approves BridgeBio\u2019s rare disease drug for muscular dystrophy - Endpoints News",
+    "clean": "FDA approves BridgeBio\u2019s rare disease drug for muscular dystrophy",
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUGRlRnlXY3ZMeF9ZeU1IaGpYdllQQWc2MjJKeGxhWVFQOWE4NEVyX3RPVW51QlJjUzNvV3AyUGFWVWN6SldkSXBLTlJVWmhYd1c1WWlObEhHVm9DWnlqd3Q4MlNDYTdEUlZZZHc0RmVCQUhNVHJlb1lxWHVPUml3NDY0S0xJTHdGN2c2R0ZTYks?oc=5",
+    "source": "Endpoints News",
+    "desc": " FDA approves BridgeBio\u2019s rare disease drug for muscular dystrophy &nbsp;&nbsp; Endpoints News ",
+    "date": "2026-11-23",
+    "cat": "drugs",
+    "n_outlets": 4,
+    "outlets": [
+     "BioSpace",
+     "CNBC",
+     "Endpoints News",
+     "Reuters"
+    ]
+   },
+   {
+    "title": "Elon Musk's Neuralink gains FDA approval to conduct pivotal trial for chip implant - TradingView",
+    "clean": "Elon Musk's Neuralink gains FDA approval to conduct pivotal trial for chip implant",
+    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQaWhIVWtsQlBkQko2alNhUDluZUtJVzFRaFN2T3dJQlFrZFZ6bXk3YldaRHZSMW54cDJ5TENRcjFaTDJzcXZlNWhwWGM0azZDQktGTko2NlNhbElvQmpPc1FiQkNHT2NROGk4REZiQ2M2NU1Kb3FHZzFGRHRUWVJqWmRLeXVpTndURnhwdVZWTGViV3NxNVJnTmRPaUpKU2hDb21pMXQycmpBZm82aUlXaWxXcHl6Z3lILWZ0aVpQUVFtQ2NEaTBKMzdHcTR2TXZnVkxhdEVhc1lkZWZ6d3c?oc=5",
+    "source": "TradingView",
+    "desc": " Elon Musk's Neuralink gains FDA approval to conduct pivotal trial for chip implant &nbsp;&nbsp; TradingView ",
+    "date": "2026-11-25",
+    "cat": "drugs",
+    "n_outlets": 4,
+    "outlets": [
+     "Anadolu Ajans\u0131",
+     "MedWatch",
+     "The Next Web",
+     "TradingView"
+    ]
+   },
+   {
+    "title": "AlzeCure Pharma Appoints Johan Sandin as Permanent CEO, Strengthens its Commercial Organization and Elects Janet Hoogstraate as New Chair of the Board - Yahoo Finance",
+    "clean": "AlzeCure Pharma Appoints Johan Sandin as Permanent CEO, Strengthens its Commercial Organization and Elects Janet Hoogstraate as New Chair of the Board",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPdVJWZkJ3WHVMNlVwckN2eHJOVnRTYTh0VUVQMGE1THhpMmNleUlkSkhYSVVxT2V1OGxHQ3M1cUpJSFRIUktBNjg5MEc4UFg4ZFgwSEJwSThiaUJGZDhmSUllcGhHd2xFYTZZZGJGdWFBYzVzRnk4OFBBeVZWell0d3RaSklrdy1BdHNqVzZyZ3ZGNHhCZDBWVEVlS3VCNUk?oc=5",
+    "source": "Yahoo Finance",
+    "desc": " AlzeCure Pharma Appoints Johan Sandin as Permanent CEO, Strengthens its Commercial Organization and Elects Janet Hoogstraate as New Chair of the Board &nbsp;&nbsp; Yahoo Finance ",
+    "date": "2026-11-24",
+    "cat": "hiring",
+    "n_outlets": 3,
+    "outlets": [
+     "The Pharma Letter",
+     "Yahoo Finance",
+     "www.marketscreener.com"
+    ]
+   },
+   {
+    "title": "FDA Approves Cogent Biosciences\u2019 Ekitna for Advanced GIST, Doubling Progression-Free Survival - PharmExec.com",
+    "clean": "FDA Approves Cogent Biosciences\u2019 Ekitna for Advanced GIST, Doubling Progression-Free Survival",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNVUF2VDBfdkRrNV9hZXQwb3QzX2lLTU9XZVllR3ZQSWxCTUYxU1dvUURPVFYtOGY4cUxZanBjZ21FRTRzNUxieDJqM01vU1RacEJDVW5VYXUtNnN4anplWFF5U25mdkxjSXZMVmVGb1pHZWFkV0lVT3NLOHFKX3lUNVp1cFFkbXJiZFRNRlhoRjdweDRzTGlfMExJZjlSLWZNWnFTOFpfcHJxZHdPN2M0TkpaLWpZMWdNVUE?oc=5",
+    "source": "PharmExec.com",
+    "desc": " FDA Approves Cogent Biosciences\u2019 Ekitna for Advanced GIST, Doubling Progression-Free Survival &nbsp;&nbsp; PharmExec.com ",
+    "date": "2026-11-24",
+    "cat": "drugs",
+    "n_outlets": 3,
+    "outlets": [
+     "Medscape",
+     "PharmExec.com",
+     "Pharmaceutical Technology"
+    ]
+   },
+   {
+    "title": "US FDA approves Cogent's combination treatment for advanced stomach cancer - Reuters",
+    "clean": "US FDA approves Cogent's combination treatment for advanced stomach cancer",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQd3VwcDBiRHhiU2pwbmR4NHpHUlRUM2xvVE1sZ3htS1FpajZ5S3VVM2ZHQVRTdkhZOVU2eHpHRHVLVnZxbzlIT1NnYlMzUG5LY2pqVDBCV3FKcHU0Y2NnaDkxY3cycVdhMnhWRmFjQUJ6bHI3SXlra2VpcVFLbWw1SXl3VVNPUDRLdHFNTUlNV2R3VmlSTVpoZHJmMjZLbWt6QWw2SmpoQWowMnprSzU2SjdYVUVWcVhfSVVlcnViZw?oc=5",
+    "source": "Reuters",
+    "desc": " US FDA approves Cogent's combination treatment for advanced stomach cancer &nbsp;&nbsp; Reuters ",
+    "date": "2026-11-24",
+    "cat": "drugs",
+    "n_outlets": 3,
+    "outlets": [
+     "News-Medical",
+     "Oncodaily",
+     "Reuters"
+    ]
+   }
+  ],
+  "funding": [
+   {
+    "title": "Led by founders of J&J-acquired Intra-Cellular, Ritzey debuts with $112M for DYRK1A inhibitors - Fierce Biotech",
+    "clean": "Led by founders of J&J-acquired Intra-Cellular, Ritzey debuts with $112M for DYRK1A inhibitors",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQT1diZmlkanBUaXZmdU5CcS1PN0wtQm45SzkxbXNUeFB5TVc4Yl9mNnVfVW1sdDYzamc4SnI0b3hlNGxqeVFEUlRMWUpCeUVvWmpydTkzdHdUM29HZ1VqTm9pSnRWYml1OHFMakZua0Zxa3ZDTTZEc1JCZTEwTm9wTFJaNmFXVHh2N2s1LU1iY2c0UHpBZWdsc3N1c3k?oc=5",
+    "source": "Fierce Biotech",
+    "desc": " Led by founders of J&J-acquired Intra-Cellular, Ritzey debuts with $112M for DYRK1A inhibitors &nbsp;&nbsp; Fierce Biotech ",
+    "date": "2026-11-23",
+    "cat": "funding",
+    "n_outlets": 1
+   },
+   {
+    "title": "Did Anthropic\u2019s Biotech Ambitions Boost Its IPO Valuation? - WSJ",
+    "clean": "Did Anthropic\u2019s Biotech Ambitions Boost Its IPO Valuation?",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUDhSTmM5MTYzM0JiYVhYa0J1eFRCVno4LXFtMTBTeUpyZ3hZTUZpNkJIMlJtSnZBM3lvaHc2UC1UXzlUWUNMTVA2Z2d4Qmd6enZxVXRTWEFMaVpuQW10WF9qVFFaUHlSYnJXN1BiSENOMUJYX3l4Q2M2Skg5V0labGVxRkk1QXRSaDh3TkdVZkFyQm9hMk1tMWRHdkhCOWZfaDR0bGdleVU?oc=5",
+    "source": "WSJ",
+    "desc": " Did Anthropic\u2019s Biotech Ambitions Boost Its IPO Valuation? &nbsp;&nbsp; WSJ ",
+    "date": "2026-11-23",
+    "cat": "funding",
+    "n_outlets": 1
+   },
+   {
+    "title": "27 Biopharma Trends to Watch in the United States in 2027 - BioPharma APAC",
+    "clean": "27 Biopharma Trends to Watch in the United States in 2027",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPa3NnZE8waElkVV9Jamp1V1ZvR01JdzVOMUhMUkZiTVE0d2hhTWprZkRwcEVaNEMtRndDMkE5aGRlaGZsekRicjNSdlZNRktTRi1seF81VWVSVHhYVHpCUVg4RVNOUkJXeDJnb0dJSUZ5Z2tyMU1QY25FcXZTbVNLRE5qUU5ITFFjN3g3eFN3bWk2U1NBYWNtYW5JN2Zja3NCby1NcV9INWo?oc=5",
+    "source": "BioPharma APAC",
+    "desc": " 27 Biopharma Trends to Watch in the United States in 2027 &nbsp;&nbsp; BioPharma APAC ",
+    "date": "2026-11-24",
+    "cat": "funding",
+    "n_outlets": 1
+   },
+   {
+    "title": "Lutein ester Xanthogreen TOS raises macular pigment by up to 45% in placebo-controlled study, with gains from Day 30 - Nutraceutical Business Review",
+    "clean": "Lutein ester Xanthogreen TOS raises macular pigment by up to 45% in placebo-controlled study, with gains from Day 30",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZzdWdGIxam5IbXNpenM2RjNhckk5ci1ud0Z1ZHBRNTg0Y3U0SGFIMnZJb3VzZ21ZOHNVQ1NCbUN6SmxXbnFBTVpYRHZ5V2ZuNmt0ZGdMYWxNS0xPdVNzLWw0RnZ5aUtPR0ZhOXp0Qkp0N1BiYlI2RnQxUFREOHNKVXJ3MmVfVkFhV0h3QkpMcXhyMHdKaGItTjRR?oc=5",
+    "source": "Nutraceutical Business Review",
+    "desc": " Lutein ester Xanthogreen TOS raises macular pigment by up to 45% in placebo-controlled study, with gains from Day 30 &nbsp;&nbsp; Nutraceutical Business Review ",
+    "date": "2026-11-24",
+    "cat": "funding",
+    "n_outlets": 1
+   },
+   {
+    "title": "Best Biotech PR Agencies 2026: 6 Firms Compared - Everything-PR",
+    "clean": "Best Biotech PR Agencies 2026: 6 Firms Compared - Everything-PR",
+    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAza0k0ZlJLajdndTlrRlltZWs4a0dsNzJPTnFKR2xOVWQ1RUl5Nm0waXh6R0EyWk83alUwemlJQnNRZjVLdlVBSUQxVkhqbVBfNlFCUE5Oakk?oc=5",
+    "source": "Everything-PR",
+    "desc": " Best Biotech PR Agencies 2026: 6 Firms Compared &nbsp;&nbsp; Everything-PR ",
+    "date": "2026-11-24",
+    "cat": "funding",
+    "n_outlets": 1
+   }
+  ],
+  "mergers": [
+   {
+    "title": "Sanofi, with $41B Insmed buy, inks year\u2019s biggest biopharma acquisition - BioPharma Dive",
+    "clean": "Sanofi, with $41B Insmed buy, inks year\u2019s biggest biopharma acquisition",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQaXFIbFVLMUs0dllpWkEtUGhDdWc4ekFjdFg3eVdPOXdyLWpNM1FOcm4tQkgzXzlTVWcxRTYtRjI4NGdOOUk3US1Ndjhtdk50ZUc0QzBlR3ZyQ2w1Sk9EM3g1ZFM5Wll6UXd0WU83VE81dDQ2eDhFdjN4eGdSX080RWVpcDhlT2lWU1lTUzIxTVlia2NJM3Q0MzBzUzNidw?oc=5",
+    "source": "BioPharma Dive",
+    "desc": " Sanofi, with $41B Insmed buy, inks year\u2019s biggest biopharma acquisition &nbsp;&nbsp; BioPharma Dive ",
+    "date": "2026-11-24",
+    "cat": "mergers",
+    "n_outlets": 3
+   },
+   {
+    "title": "Bayer Signs Cancer Drug Deal of Up to $3.25 Billion With Hansoh - Bloomberg",
+    "clean": "Bayer Signs Cancer Drug Deal of Up to $3.25 Billion With Hansoh",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTU9IVENxaUxJaVBoaGFMN3c4clBJOFlpUm5JOEVlRVp3dnNFWnRPTmNPUTRmYUp3UzRMYWt6SXRqeUhnM2hSVUhxR3ltQk14ZV9tV2lJT2MtMGRZRnRtNTA0WWhHQ3FvakFwQS1yWWc0S05Cenl0QjF2S2kzU0l5VlJ2NDJzZHdyUGVRRVU4NWdVR21wNk10enNBRHE0cTJfZGVsYjJJakpvWVRxUFBOMmZxOA?oc=5",
+    "source": "Bloomberg",
+    "desc": " Bayer Signs Cancer Drug Deal of Up to $3.25 Billion With Hansoh &nbsp;&nbsp; Bloomberg ",
+    "date": "2026-11-25",
+    "cat": "mergers",
+    "n_outlets": 2
+   },
+   {
+    "title": "French pharma Sanofi to buy Bridgewater-based Insmed for $41B - ROI-NJ",
+    "clean": "French pharma Sanofi to buy Bridgewater-based Insmed for $41B - ROI-NJ",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNjZReTU3XzFQVVRid04tNjZ6LVduSGh2OW1ITE5QUVlsMG41Vk5ab3I5WnFfWGhRUWVlMFUwWmdPUjEtT3lPR3EtMzRfcklHWThaR1NndzI5YWVCLVA3bEUtNFpDWlhnMF9ZeGs4R2hwa3NNc2FGTlZxS0JfVVRNdW9wZzlNZVlHaklmXzNGUWJTaURiQWR2c2xLanp2UFpLZTMyQlc5VnFJUQ?oc=5",
+    "source": "ROI-NJ",
+    "desc": " French pharma Sanofi to buy Bridgewater-based Insmed for $41B &nbsp;&nbsp; ROI-NJ ",
+    "date": "2026-11-24",
+    "cat": "mergers",
+    "n_outlets": 2
+   },
+   {
+    "title": "Sanofi Agrees US$41bn Deal to Acquire US Biotech Insmed - Healthcare Digital",
+    "clean": "Sanofi Agrees US$41bn Deal to Acquire US Biotech Insmed",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOQmFBMzN0Y1MyNUZ0N1phdU9zRzdhXzlPU1VsS0JudDFSQVd4QVBFX1JVaGVETDFiaEVqcEZlRlpWNllDYmtaaUJtcmhhMlRzOTIxU1U5Ym5uUVpRZEd3dXBZcmZnT29EVDlvRXVMQ2hVamZTRkE3Z2Q5WURMdGRuWHhqdkUwUy04V1g2amd5MUJReGFDZnc?oc=5",
+    "source": "Healthcare Digital",
+    "desc": " Sanofi Agrees US$41bn Deal to Acquire US Biotech Insmed &nbsp;&nbsp; Healthcare Digital ",
+    "date": "2026-11-24",
+    "cat": "mergers",
+    "n_outlets": 2
+   },
+   {
+    "title": "EQT Unit to Buy Majority Stake in Specialty Pharmaceutical Company Kelso Pharma - marketscreener.com",
+    "clean": "EQT Unit to Buy Majority Stake in Specialty Pharmaceutical Company Kelso Pharma",
+    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQVHd0WDVKT3ZPekcwME9nODFzZWNLME04YW1mR28ybzdMaV9YYTJLMzRTOWxTNlNvNERGaXIxOWN1Zks4cGJBcWhhdThlSU5PZHBLdmhnbFF3OHdzWWhfUG56VjZWb3czeVhteExndmpQX3UzY2JVRFliMHZUX3JCMG0yYjFxdTFmTkdPbXJPaTQxaHExQUNKV3ZJZXhKWXltV055Y2t3RmNic3d3YTFMYXpSWDFNejJFWm1kYVRTQ3RfNUtIX2o1ZC1hMDY?oc=5",
+    "source": "marketscreener.com",
+    "desc": " EQT Unit to Buy Majority Stake in Specialty Pharmaceutical Company Kelso Pharma &nbsp;&nbsp; marketscreener.com ",
+    "date": "2026-11-27",
+    "cat": "mergers",
+    "n_outlets": 2
+   }
+  ],
+  "hiring": [
+   {
+    "title": "Capricor weighs 'draconian' job cuts after FDA declines to approve Duchenne therapy - Reuters",
+    "clean": "Capricor weighs 'draconian' job cuts after FDA declines to approve Duchenne therapy",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNVlBBNjBkQ0FRYnhMaWh1Z2duR0tncHBQVjE1YmZxZWZkQlZoci1UdWpEM1I0OHhvVUJNcV9OekZPd1N1VXN5ZVJzQkNueWVSTzcwbnEyc3pJdDhKUzZ4VlVlQnpxVnpuQzVqc1NUNnNiSU5NNFQ1MWZNajNNYnpXZUFuanRnSVN4RFNEWEdld2tlM1JxVlhxZHpoTDRPVVRGbmhXVE9EemFmRFhxRG82LXV6MDlZTFU?oc=5",
+    "source": "Reuters",
+    "desc": " Capricor weighs 'draconian' job cuts after FDA declines to approve Duchenne therapy &nbsp;&nbsp; Reuters ",
+    "date": "2026-11-23",
+    "cat": "hiring",
+    "n_outlets": 1
+   },
+   {
+    "title": "Arcus stops Phase 3 study of CD73 inhibitor; Novartis\u2019 Leqvio eases heart event risk - Endpoints News",
+    "clean": "Arcus stops Phase 3 study of CD73 inhibitor; Novartis\u2019 Leqvio eases heart event risk",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMjJuWmltUzluVUd3MnJnemQyU2ttX1VaZnFVbG1PTW5VYV90dWtWb3ZvSWVFSzM1c1EyaFh2N255Sjk5ai1ldlVpNVNQV29ZWE9vZW12b0VNQ2NwVGRRNk9hWXJmT2lVa1lFa2wtWWJobVBxRE9YU2xkR1gzdEJIaXVhUFJHckVfUDZRZ1ctNWMtWUxaZE83OGZ6eXBVQTFqNU9ZOTk0UmItZw?oc=5",
+    "source": "Endpoints News",
+    "desc": " Arcus stops Phase 3 study of CD73 inhibitor; Novartis\u2019 Leqvio eases heart event risk &nbsp;&nbsp; Endpoints News ",
+    "date": "2026-11-23",
+    "cat": "hiring",
+    "n_outlets": 1
+   },
+   {
+    "title": "Orca deploys undisclosed number of layoffs amid focus on Tregzi launch - Fierce Pharma",
+    "clean": "Orca deploys undisclosed number of layoffs amid focus on Tregzi launch",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxObUN0QTRWMmUtTVpueVBGOUhQXy1KNDF5cUJHYzVVNkZrUUxUa2pyTldKV2UxTDNmb2xxRDNLVl80dmMzOTdHUElTSGhNMjlLSWN4SVJXTVI4Q3Fhcjh0M3BPbUFGZ0pKdFdubTJHTE9SX0tFRkxob1BlZ1RHamFSQTRkTzV5cTFK?oc=5",
+    "source": "Fierce Pharma",
+    "desc": " Orca deploys undisclosed number of layoffs amid focus on Tregzi launch &nbsp;&nbsp; Fierce Pharma ",
+    "date": "2026-11-24",
+    "cat": "hiring",
+    "n_outlets": 1
+   },
+   {
+    "title": "Kymera\u2019s historic $1.75B offering; DiaMedica\u2019s fetal growth restriction data - Endpoints News",
+    "clean": "Kymera\u2019s historic $1.75B offering; DiaMedica\u2019s fetal growth restriction data",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNU0Z4VnBaQ1lpLXRHTmxqUnpxNHE3MllqVkM4b0dka2VTNGl0SFBPQ0JUTm1vSjg2OUZ5T1JhRUFnSEVTOWJaNjRPQVcwaXBGaVZILTNORnJ6TWhQZUdoQ1Z2WkI5RDZFU2FRaFJJMTNZN2U4V2YycnlfVFNyQ04xMXB5ZldPNm9WbDhZcFdNdndvQU9yeW9WbFlZT0N0UQ?oc=5",
+    "source": "Endpoints News",
+    "desc": " Kymera\u2019s historic $1.75B offering; DiaMedica\u2019s fetal growth restriction data &nbsp;&nbsp; Endpoints News ",
+    "date": "2026-11-24",
+    "cat": "hiring",
+    "n_outlets": 1
+   },
+   {
+    "title": "Why Big Pharma Should Worry About Anthropic - AIM Media House",
+    "clean": "Why Big Pharma Should Worry About Anthropic",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNNHZ3bkFoYUp3eG8yN1FVdHdXVERyalF6Q3pRUjBtN3lQelBuTkpQMnRhdVh1S1pBalM3cW1hTzFmTmY0V0Z2eEI1bHJwNUp2M19xck1lX3NoUi0tTk5fOFJuMGxlRlFRU3hGRFlYMXl1bEowLVVHVUc1VGd5MXJNUHR3?oc=5",
+    "source": "AIM Media House",
+    "desc": " Why Big Pharma Should Worry About Anthropic &nbsp;&nbsp; AIM Media House ",
+    "date": "2026-11-23",
+    "cat": "hiring",
+    "n_outlets": 1
+   }
+  ],
+  "trials": [
+   {
+    "title": "Kymera\u2019s oral eczema drug impresses analysts with Dupixent-like phase 2 efficacy - Fierce Biotech",
+    "clean": "Kymera\u2019s oral eczema drug impresses analysts with Dupixent-like phase 2 efficacy",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNN05LYWRycko1clhMek1aVG94dmU0ZHV3UGx5T01ra3NwM0NMRW9VVTlMM3c4bjVqYmNrcVNOM2pYVmgyNkNielhpS1RkSnJlMHZzcmRZdlc3WlFYOWpWM1NKV2NtbXAxUnFMOHVEOUJ2SFc2bm5TMGY2bHNyQWt0TXdmTUc3SFYtdFVOYlYwcUsyandITzFLYnNLWXd2VjhkSTBVWkEtVzRnakE?oc=5",
+    "source": "Fierce Biotech",
+    "desc": " Kymera\u2019s oral eczema drug impresses analysts with Dupixent-like phase 2 efficacy &nbsp;&nbsp; Fierce Biotech ",
+    "date": "2026-11-23",
+    "cat": "trials",
+    "n_outlets": 1
+   },
+   {
+    "title": "Daraxonrasib for Pancreatic Cancer: What Patients Need to Know About FDA Approval and Latest Clinical Trials - Memorial Sloan Kettering Cancer Center",
+    "clean": "Daraxonrasib for Pancreatic Cancer: What Patients Need to Know About FDA Approval and Latest Clinical Trials",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVW44aHFtT0xweVk4WjItWElHNnA4RU1EbFBUUmZhTGEyakJFRGtpdVlLQmprQVFzeTNlZ2hURzFMV2ZNZjkzd25PRGk3MWdLdXhxaXRWRDdoM2VLTS1VWm1FQjRpSDRPQ2NuM2dkRklaQnY5N1RKQTZtNjF2Y0ZxVXE1T0E4bHZoamZuSmc3dWxhcWVDMlJQMUxoOWZMVXNrUFQ1QXBB?oc=5",
+    "source": "Memorial Sloan Kettering Cancer Center",
+    "desc": " Daraxonrasib for Pancreatic Cancer: What Patients Need to Know About FDA Approval and Latest Clinical Trials &nbsp;&nbsp; Memorial Sloan Kettering Cancer Center ",
+    "date": "2026-11-23",
+    "cat": "trials",
+    "n_outlets": 1
+   },
+   {
+    "title": "Silexion Therapeutics Opens First Two Clinical Sites in Germany for Phase 2/3 Trial of SIL204 in Locally Advanced Pancreatic Cancer - Yahoo Finance",
+    "clean": "Silexion Therapeutics Opens First Two Clinical Sites in Germany for Phase 2/3 Trial of SIL204 in Locally Advanced Pancreatic Cancer",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNczQ2VFVXWXE1Q3YxTEpwSVpucXFINVdScVc4TkJ2QmNsa0pTS1R4bnp5OTZ6aGdQYm8zakI0ZHozM3M5MlRpQ0pibEE5VEh0TkhOQzdNYWJPYlgwNk90OGpWcV81ZjM3dkswSHdkZnRnME5TU0ZHcU9IT3h6QnhlMTVtSzVMdDhOb3JrcUQycXdadUdkdWNoeXpiVlNKN0U?oc=5",
+    "source": "Yahoo Finance",
+    "desc": " Silexion Therapeutics Opens First Two Clinical Sites in Germany for Phase 2/3 Trial of SIL204 in Locally Advanced Pancreatic Cancer &nbsp;&nbsp; Yahoo Finance ",
+    "date": "2026-11-23",
+    "cat": "trials",
+    "n_outlets": 1
+   },
+   {
+    "title": "Arcus Stops Phase 3 PRISM-1 Trial of Quemliclustat in Metastatic Pancreatic Cancer After Interim Analysis - CASRAI",
+    "clean": "Arcus Stops Phase 3 PRISM-1 Trial of Quemliclustat in Metastatic Pancreatic Cancer After Interim Analysis",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVGhlNmxGcmxyZ0xNbHN5cnI5a3lRMVpkQ3A3UXl4RWVObjE1cEo5TFZsbDlscnA1eWp2TUhLWE5qRWwwVjBwWWxTWFluUW9panFLTEZzbDliOGFmR1kxTmZJZ2k1X0Y2dUlPQXJ4NURmVkUzdFpid0tMWUNVdF9ESF9KSDkzSDJkMGJpSE0yZFJZWk00?oc=5",
+    "source": "CASRAI",
+    "desc": " Arcus Stops Phase 3 PRISM-1 Trial of Quemliclustat in Metastatic Pancreatic Cancer After Interim Analysis &nbsp;&nbsp; CASRAI ",
+    "date": "2026-11-23",
+    "cat": "trials",
+    "n_outlets": 1
+   },
+   {
+    "title": "ONL Therapeutics Completes Enrollment in Phase 2 GALAXY Trial Evaluating Xelafaslatide for GA - Eyewire+",
+    "clean": "ONL Therapeutics Completes Enrollment in Phase 2 GALAXY Trial Evaluating Xelafaslatide for GA",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPd3owcXdNMzZhRE95VU90VFJXOU9hMEUxdzBPc1FsTDMwNFptdGktdTJ4WGNsSGJSRkgxdW5oOHpYbV9MV2tIcmZybVNWRWpMSC1rbjlSUEtaZ1hqRWFGaFprYTAtUi1hamFMNEtXTE5EYktlSEJOc01aQWlTdXZzNDliWGxlOHRRWHUtOG53N3NFTlFiQVI2anhjVHZ2R0tTSGVvRW9LWFpkcEZhQS1vRkduR2k3aG9KVGtr?oc=5",
+    "source": "Eyewire+",
+    "desc": " ONL Therapeutics Completes Enrollment in Phase 2 GALAXY Trial Evaluating Xelafaslatide for GA &nbsp;&nbsp; Eyewire+ ",
+    "date": "2026-11-23",
+    "cat": "trials",
+    "n_outlets": 1
+   }
+  ],
+  "drugs": [
+   {
+    "title": "FDA approves BridgeBio muscular dystrophy drug - BioPharma Dive",
+    "clean": "FDA approves BridgeBio muscular dystrophy drug",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOQzFIRXZSMmktMWxmYUQ2ektJenlzQWd1ZkFMdFdJblIyMXVPYzNxbS1nVUVKbDFXTUxrVjNzSG0xT0tjVk9RTi1Fa2xHS29EYWZmUU1TVHN2X01tOXVCSFdneThNRl9nUEFxX1E1dnIxRzNuOXB4RDBtRXBsUmdDQ3o2WEh3RFY3dVplc0NwbFhMUnFoaG5seVg5MWRHdE1kWVZEcQ?oc=5",
+    "source": "BioPharma Dive",
+    "desc": " FDA approves BridgeBio muscular dystrophy drug &nbsp;&nbsp; BioPharma Dive ",
+    "date": "2026-11-24",
+    "cat": "drugs",
+    "n_outlets": 3
+   },
+   {
+    "title": "Neuralink Obtains FDA Approval for ALS Brain Implant Trial - Gizmodo",
+    "clean": "Neuralink Obtains FDA Approval for ALS Brain Implant Trial",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQa3Y2SXhMQ0JNTFVidGdnVTh5VmxiRHVHanF2QkxxRktHemNmY1lWdjI5QVdOQ3BPUVBCYm84NHljOXh6RDQ4ZHBDdS1BdkNTVEx4MVJ6NmNpbVV5REVnVUlaYWszdFpuV1hWb2tqSlNfRjNCTk1DLTJmc2NHdkktdjBYVEcwQk9TRlJlQzR3bVFhbXM?oc=5",
+    "source": "Gizmodo",
+    "desc": " Neuralink Obtains FDA Approval for ALS Brain Implant Trial &nbsp;&nbsp; Gizmodo ",
+    "date": "2026-11-26",
+    "cat": "drugs",
+    "n_outlets": 3
+   },
+   {
+    "title": "FDA Approves Upadacitinib as First Systemic Therapy for Nonsegmental Vitiligo - Pharmacy Times",
+    "clean": "FDA Approves Upadacitinib as First Systemic Therapy for Nonsegmental Vitiligo",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQS2hCeTNZaEZlaDhGMS1XOGhUMlktNG9lSXZHc1ktWFZzaXlKU0NkbnhVRjVGcF9Xd09mSHRtOTM1Yi1ITmZOQWZzWGlVWlc3c1VyMXdldjdQd2tXeHo5VUF3M2hEdHpqLWdiZV9zRFdUZUZ2QlgwVGVDUGFJZDhIR2dJOTNJRHV3bnlNLU5MM3lLXzFscTRUWTQ5X0tzZU9oUEw2eUJXUFJnZUVHcHpnUU93?oc=5",
+    "source": "Pharmacy Times",
+    "desc": " FDA Approves Upadacitinib as First Systemic Therapy for Nonsegmental Vitiligo &nbsp;&nbsp; Pharmacy Times ",
+    "date": "2026-11-24",
+    "cat": "drugs",
+    "n_outlets": 2
+   },
+   {
+    "title": "FDA approves Neuralink\u2019s LINK Pivotal Study, the first US pivotal trial of an implantable brain-computer interface - 2 Minute Medicine",
+    "clean": "FDA approves Neuralink\u2019s LINK Pivotal Study, the first US pivotal trial of an implantable brain-computer interface",
+    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNbDkxbXkwTnRoYU1lN0hoNThHaTZnZkFIcGRpNm04MUFJd3VBNVNnbUFnek43ZVl3eE5DVm85SnhDekhYZjgxLWpxWUhvclZnQWFLTy1zZzdHTk90VEFRTDVIeTRNSmY0SERWQ296cGE0ZTVXTzQ1YVk5NlEzZ0hybXFfQnh1dWtMRWtnc1h0WnBpX0E3Z1AxNUJyczlKZHZoUEw3RnhFLS1hQ04tTzZkbEc2QXA4V3ZxMUlIT0poNGdLY284MkFDc3BiOVlId0p6SHEzOWwyd0t0NWpNbWc?oc=5",
+    "source": "2 Minute Medicine",
+    "desc": " FDA approves Neuralink\u2019s LINK Pivotal Study, the first US pivotal trial of an implantable brain-computer interface &nbsp;&nbsp; 2 Minute Medicine ",
+    "date": "2026-11-26",
+    "cat": "drugs",
+    "n_outlets": 2
+   },
+   {
+    "title": "Cogent Biosciences Wins FDA Approval for First Drug, Plans $49,000-a-Month Launch - Yahoo Finance",
+    "clean": "Cogent Biosciences Wins FDA Approval for First Drug, Plans $49,000-a-Month Launch",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOUS1HNG0xU3dfcVNBUWhybnIyZTRrQmFPcElXeUdjblJiYTFJVkhFWjhkTjlXSnpqQzg3Mjc4NEJvcDVtenVSTmF0ZGJHa0E4amF3ZUFUbXdka3VXQ0NhaWt6ZUhmek9FQ3lsLWZ3TnRBYkxGeVBFOGRHMjhVN05NSmEwN19KaE1DNWtCUlNGTFZKSEJIZ2lYRF9reVFjdw?oc=5",
+    "source": "Yahoo Finance",
+    "desc": " Cogent Biosciences Wins FDA Approval for First Drug, Plans $49,000-a-Month Launch &nbsp;&nbsp; Yahoo Finance ",
+    "date": "2026-11-26",
+    "cat": "drugs",
+    "n_outlets": 2
+   }
+  ],
+  "academia": [
+   {
+    "title": "NIH Funding Cuts Halt Alzheimer's Research, Threaten Trust in Black Communities - The EDU Ledger",
+    "clean": "NIH Funding Cuts Halt Alzheimer's Research, Threaten Trust in Black Communities",
+    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNWkIyMmZSUWh0N2pTaldiSG5zZ1h3MFo4MlRBRlhYR1dJQ2R5UU5MMlBBMDAyWWpELTZDcU5xTC1SUk1XQWR6aml5VUxHdkx2SGNIczE5SDJncUx4Vl9aUENJc296SjlIeXA0UWNZelFFcjBkczk3T1B6RjhneV9ZRU9FS3hVRmpQWUE4c3RjT3FIdUpseU9qNUFUbUNnaDU3d1p2WFpaYmZRVkxmWkRlN3RXby1RTTAzNnZiN21TTHpucVhwM3pDYzNIempVeDR0OEE?oc=5",
+    "source": "The EDU Ledger",
+    "desc": " NIH Funding Cuts Halt Alzheimer's Research, Threaten Trust in Black Communities &nbsp;&nbsp; The EDU Ledger ",
+    "date": "2026-11-23",
+    "cat": "academia",
+    "n_outlets": 1
+   },
+   {
+    "title": "Microbiology student uses research grant to help West Alabama mothers - UA News Center",
+    "clean": "Microbiology student uses research grant to help West Alabama mothers",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZzh3azc4SzJ1UkJRRk5jWUJLVlNVOFBLVHNnMVpqZ1Y4YkZfcU90b3VKYTA1aVFBUUVHaTlrRWhqZUpHbEd6aENOWlh2aV9UTkRwS2MyN0ZacDJwSy1ma2J5OHRESnc3V1pVUEd0R1J3Z24zT2VUeTYxVDhNMDRULUN2bDZpbmNNbGJEMDRBbUZfLXlUaG8tUkJwYWUtVkE?oc=5",
+    "source": "UA News Center",
+    "desc": " Microbiology student uses research grant to help West Alabama mothers &nbsp;&nbsp; UA News Center ",
+    "date": "2026-11-23",
+    "cat": "academia",
+    "n_outlets": 1
+   },
+   {
+    "title": "Boston University Researchers Win NSF\u2019s Most Prestigious Award for Early-Career Faculty - Boston University",
+    "clean": "Boston University Researchers Win NSF\u2019s Most Prestigious Award for Early-Career Faculty",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPbGttMjNJb3ppREw2a1NsVXQxcUNoYmNOZzhQY1VOMmo2VjhsLWRmQ01JX1hkaXlpU3NDcHBranRSblZSU0UyUlRaV3V0QzJrUm9KRkhkNU5QMDVkVU03eWFPTG03SDA3OVppdUFxcVZPSzFzbVNWUTg5dnJjSlE2TWliVENEajVzVk4yNXF5TUhmQQ?oc=5",
+    "source": "Boston University",
+    "desc": " Boston University Researchers Win NSF\u2019s Most Prestigious Award for Early-Career Faculty &nbsp;&nbsp; Boston University ",
+    "date": "2026-11-23",
+    "cat": "academia",
+    "n_outlets": 1
+   },
+   {
+    "title": "SPH researchers awarded $3.3M NIH grant for type 2 diabetes research - Augusta University",
+    "clean": "SPH researchers awarded $3.3M NIH grant for type 2 diabetes research",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWEJrT0VFOGlBV0NJcVRtUHFMRm50Z3JSbGp4VzdfUEtJbEw4SmxTQm1OTjlYSi1XNUhrQVNwZ1FsdTRtc2NBSnlPc2h3LTR2Ulp1Um1qT1pYaHUtVDE2YmJTWWp1a3pjUmVad2VMZjVsQXFLWEgySVVTMFdMaDNBb1hmZzFLZzVuWTEwOV9oR2RmdFhwb21QN0pxSXc?oc=5",
+    "source": "Augusta University",
+    "desc": " SPH researchers awarded $3.3M NIH grant for type 2 diabetes research &nbsp;&nbsp; Augusta University ",
+    "date": "2026-11-24",
+    "cat": "academia",
+    "n_outlets": 1
+   }
+  ],
+  "platform": [
+   {
+    "title": "Elanco Animal Health Incorporat (ELAN) Stock Forecasts - Yahoo Finance",
+    "clean": "Elanco Animal Health Incorporat (ELAN) Stock Forecasts",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNeC1GSDlWbmp1U1lhUFViRjBYVEJxaXRXYmpYVldaS3NiSDhyQ0c2RE9Ta1pQZ1JhRU1aX3dqejhpSkxBelBhS2gyRnlMMTBOWk53VUhTUXFncjBjUXN1bGdiQVJSdFNOWXFWeWlabERtWUFvRDA0RTlMaTRSNGhhZXZSQ1ctSTZn?oc=5",
+    "source": "Yahoo Finance",
+    "desc": " Elanco Animal Health Incorporat (ELAN) Stock Forecasts &nbsp;&nbsp; Yahoo Finance ",
+    "date": "2026-11-24",
+    "cat": "vet",
+    "n_outlets": 3
+   },
+   {
+    "title": "scBiopsy-seq as a highly sensitive platform for temporal single-cell RNA-sequencing analysis - Nature",
+    "clean": "scBiopsy-seq as a highly sensitive platform for temporal single-cell RNA-sequencing analysis",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5iWmxaMzcxX3MyaDZ1VkdTTjMwcFZIZEFMNVdFUkpxWXBKbm4tOWhiYThxbmttTkstN1VVUGc5alRFZWpHR3RSWUFfMEU3RWVnRHhWY2V3bnFOVGM2a3ln?oc=5",
+    "source": "Nature",
+    "desc": " scBiopsy-seq as a highly sensitive platform for temporal single-cell RNA-sequencing analysis &nbsp;&nbsp; Nature ",
+    "date": "2026-11-24",
+    "cat": "ngs",
+    "n_outlets": 1
+   },
+   {
+    "title": "Wastewater sequencing enables scalable measles surveillance - Nature",
+    "clean": "Wastewater sequencing enables scalable measles surveillance",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE83b2RlRWo2aUxuMnRXTTR2cXF6cGw2bXZYTnMtUUhrSkNzNy0xVlgzaTZaZlBZb243T0VoUHNYaVpEYzFaTThyVzlMekJ0cTFyZ3V4eHY4eklqVWlEc2NB?oc=5",
+    "source": "Nature",
+    "desc": " Wastewater sequencing enables scalable measles surveillance &nbsp;&nbsp; Nature ",
+    "date": "2026-11-27",
+    "cat": "virology",
+    "n_outlets": 1
+   },
+   {
+    "title": "Illumina Fails to Fend Off DNA-Sequencing Tool Monopoly Claims - Bloomberg Law News",
+    "clean": "Illumina Fails to Fend Off DNA-Sequencing Tool Monopoly Claims",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSXZiV29tOW1FODlRYWVRYURlUWZ4SzE0dmZSSFpLMjcwTzZVbHQ0bUV3NEsycTZ1Q2NWOUdXZ3V5cmdxT3JkODMtSVRmZjA3SmNtTGJKQWcyQlBzZXpqM1pGMVJOVUI2bzZNVjBwOGE4SDBVSEpoZEY5UHA5Y1l2eUZLWHhXT1NxeTRpcUNvaHVNMHl3Q3BSOGdTREIyM2NEOVUtLQ?oc=5",
+    "source": "Bloomberg Law News",
+    "desc": " Illumina Fails to Fend Off DNA-Sequencing Tool Monopoly Claims &nbsp;&nbsp; Bloomberg Law News ",
+    "date": "2026-11-23",
+    "cat": "ngs",
+    "n_outlets": 1
+   },
+   {
+    "title": "Building the first single-cell transcriptome atlas for an adult vertebrate - BioTechniques",
+    "clean": "Building the first single-cell transcriptome atlas for an adult vertebrate",
+    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNHZrYzh1QUsySkRpUUVvNERfUk5DYlJvVFk3TUNweFBZMWNRNjR3anhNd1paeE1BZWFLeml0cmR4UmRuWFBQR002TDQ3ZnYybEdBaHVFV2p3YWl0RHNweVhFT0tOYUJUMEZXVkdKb0NVanRvdTFZQzAzR1FEYzV1Skdpa2tNNzNoM3Qta0pZUGZfNVRsS1F4OVgtSzNINks2VnIwUjZGWjcxbEVNVUo0YzVzMTVvQ3BaRkItaXZ0QmxXdUhaeTdZZQ?oc=5",
+    "source": "BioTechniques",
+    "desc": " Building the first single-cell transcriptome atlas for an adult vertebrate &nbsp;&nbsp; BioTechniques ",
+    "date": "2026-11-23",
+    "cat": "ngs",
+    "n_outlets": 1
+   }
+  ]
+ },
+ "radar": {
+  "Merck": [
+   {
+    "title": "Merck Animal Health referred over \u2018inaccurate and misleading\u2019 Bravecto Quantum claims - Vet Times",
+    "clean": "Merck Animal Health referred over \u2018inaccurate and misleading\u2019 Bravecto Quantum claims",
+    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQM3NjQ3VqTkRLeE5LczZoaDJSVDFKZk40SmlQMEUzRTRVazViTnBzdExsSTBGUnVrbmZ4WWtldzNiRklFRWNnSGxiUGZOdWVBOHRXM0JfOWo1cFZER09oTnFhREhMT09hOU1hQVpJRTdWcUl5Ti1odEx0WVM0Nmh1LXF1WTlXNWQ5a0dEOGMwVEdHSkdyS0hldHg5ZFRKa2xHRHlRMG4wMUxra2ZQMDVQVXhRUDNyX2RnTTZwdWI0OExHenBGOGM1SXNzTU8?oc=5",
+    "source": "Vet Times",
+    "desc": " Merck Animal Health referred over \u2018inaccurate and misleading\u2019 Bravecto Quantum claims &nbsp;&nbsp; Vet Times ",
+    "date": "2026-11-28",
+    "cat": "vet"
+   }
+  ],
+  "Thermo Fisher": [
+   {
+    "title": "Thermo Fisher scientific launches Gibco VaxEvo CD 293 Medium to advance adenovirus vaccine production - Manufacturing Chemist",
+    "clean": "Thermo Fisher scientific launches Gibco VaxEvo CD 293 Medium to advance adenovirus vaccine production",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQdjJpQU5KbXl2a1F4MDNiVURxYVpzdllWTDQtbi1uLXZFcEtwVVJhNUx2OTFmaWU4bHRFMEs0TmxyZzBzMWtCbm1HcmdoV2doSmVlREFYMnBSN1N4UHBQNnFJUEFJdnVxMGZKUUVwYy1zenFOQjhsTk0wcDdlWEpoOE5CRFJUN0hWNENWWjliSQ?oc=5",
+    "source": "Manufacturing Chemist",
+    "desc": " Thermo Fisher scientific launches Gibco VaxEvo CD 293 Medium to advance adenovirus vaccine production &nbsp;&nbsp; Manufacturing Chemist ",
+    "date": "2026-11-25",
+    "cat": "vet"
+   }
+  ],
+  "Novartis": [
+   {
+    "title": "Arcus stops Phase 3 study of CD73 inhibitor; Novartis\u2019 Leqvio eases heart event risk - Endpoints News",
+    "clean": "Arcus stops Phase 3 study of CD73 inhibitor; Novartis\u2019 Leqvio eases heart event risk",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMjJuWmltUzluVUd3MnJnemQyU2ttX1VaZnFVbG1PTW5VYV90dWtWb3ZvSWVFSzM1c1EyaFh2N255Sjk5ai1ldlVpNVNQV29ZWE9vZW12b0VNQ2NwVGRRNk9hWXJmT2lVa1lFa2wtWWJobVBxRE9YU2xkR1gzdEJIaXVhUFJHckVfUDZRZ1ctNWMtWUxaZE83OGZ6eXBVQTFqNU9ZOTk0UmItZw?oc=5",
+    "source": "Endpoints News",
+    "desc": " Arcus stops Phase 3 study of CD73 inhibitor; Novartis\u2019 Leqvio eases heart event risk &nbsp;&nbsp; Endpoints News ",
+    "date": "2026-11-23",
+    "cat": "hiring"
+   }
+  ],
+  "GenScript": [
+   {
+    "title": "GenScript Convenes AI, Biotech and Investment Leaders in London as Faster AI-Enabled Drug Design Raises the Stakes for Biological Evidence - PR Newswire",
+    "clean": "GenScript Convenes AI, Biotech and Investment Leaders in London as Faster AI-Enabled Drug Design Raises the Stakes for Biological Evidence",
+    "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxOSHJNaUZjYnJGZUxwR0ltRVdlZldZc3prcE4tRi13YW9HS0oxRktMZU5pWHVZMmJDSFVZcG02bFFlWm1LejFtWjhoR2RqM1lEWTlhLUpoaTYxdWRqazRQVDN0REtqZzdzc0xRY3N0TUZObVZ4ZElzY1NjTldkOGNBeGFRanZoTVVfMDJxQ28ySENmRzFLTkYtTTVaOG9qLWZ5emMyVHY1NVJYZmZITFNqV1BkV2doc0NtRkw4cTdDUmFvWTFVT0NyZGRMNEhpLTVPT0xWSjJZbkJSYWlZSFFSSldUSHo5aWhQeTcwcnI0WnNtTk5mTDhZbEtNQVZ0Q182QXRENVlUMmk3UmliUFA2YUNha0NLTG1odVk3MkJR?oc=5",
+    "source": "PR Newswire",
+    "desc": " GenScript Convenes AI, Biotech and Investment Leaders in London as Faster AI-Enabled Drug Design Raises the Stakes for Biological Evidence &nbsp;&nbsp; PR Newswire ",
+    "date": "2026-11-25",
+    "cat": "funding"
+   }
+  ],
+  "Insmed": [
+   {
+    "title": "Biotech Growth Trust Benefits As Sanofi Agrees $41bn Insmed Takeover - DirectorsTalk Interviews",
+    "clean": "Biotech Growth Trust Benefits As Sanofi Agrees $41bn Insmed Takeover",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSEMxTXROYmNCS0JObkFpTUpZTkpINVpDQTF0RndvWXJINnJoUEo3YjExa25DSFI3ckFKLUwtOU1rTVJIVV9EUGk4bkVTSnpucjkzSlZfTV9oSGZSTnMyekRwd3g0dGtMQVU5MFFZZlBQM0FBZmVDNHJxWGN5YmhkLW1BQzhSUjUxM3ViMmx0a0ZIb202NkhYNXJGNThUYWpKdzR5ZU9VMDViRjBsTThqd2ludzBMcU9mWkE?oc=5",
+    "source": "DirectorsTalk Interviews",
+    "desc": " Biotech Growth Trust Benefits As Sanofi Agrees $41bn Insmed Takeover &nbsp;&nbsp; DirectorsTalk Interviews ",
+    "date": "2026-11-25",
+    "cat": "mergers"
+   },
+   {
+    "title": "Sanofi, with $41B Insmed buy, inks year\u2019s biggest biopharma acquisition - BioPharma Dive",
+    "clean": "Sanofi, with $41B Insmed buy, inks year\u2019s biggest biopharma acquisition",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQaXFIbFVLMUs0dllpWkEtUGhDdWc4ekFjdFg3eVdPOXdyLWpNM1FOcm4tQkgzXzlTVWcxRTYtRjI4NGdOOUk3US1Ndjhtdk50ZUc0QzBlR3ZyQ2w1Sk9EM3g1ZFM5Wll6UXd0WU83VE81dDQ2eDhFdjN4eGdSX080RWVpcDhlT2lWU1lTUzIxTVlia2NJM3Q0MzBzUzNidw?oc=5",
+    "source": "BioPharma Dive",
+    "desc": " Sanofi, with $41B Insmed buy, inks year\u2019s biggest biopharma acquisition &nbsp;&nbsp; BioPharma Dive ",
+    "date": "2026-11-24",
+    "cat": "mergers"
+   },
+   {
+    "title": "Sanofi to buy Insmed in largest pharma acquisition since 2023 - C&EN",
+    "clean": "Sanofi to buy Insmed in largest pharma acquisition since 2023",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZlhrcjJSaEZqT0R2UGUweF9zVkFqQjlBZktvRWc4c2F1MzZfZV9oa0xwS01NeW9CLWdtMkxJUkpoTWZyZmowb2VmQUlSLUs0S2VJTHEzWXVVSTZjaENtNGwxM0F6SGNTR19QR3k4dlowVW1SS0F2R0F1WHFWdFhHbU43OE9SOFhuTk9LaTFvUG11SzdTcWt6QWNnVEFoRDZUUnc?oc=5",
+    "source": "C&EN",
+    "desc": " Sanofi to buy Insmed in largest pharma acquisition since 2023 &nbsp;&nbsp; C&EN ",
+    "date": "2026-11-24",
+    "cat": "mergers"
+   }
+  ]
+ },
+ "top5": [
+  {
+   "pmid": "43095501",
+   "title": "Breaking the immunogenicity barrier: strategies for therapeutic antibody discovery in canine and feline medicine",
+   "journal": "Front Vet Sci",
+   "date": "2026",
+   "doi": "10.3389/fvets.2026.1989446",
+   "authors": "Wang Z \u2026 Yang Q",
+   "pubtype": [
+    "Journal Article",
+    "Review"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43095501/",
+   "field": "Veterinary Medicine",
+   "score": 19,
+   "hits": [
+    "canine",
+    "feline",
+    "immunogenicity"
+   ],
+   "why": "Multiple discovery platforms exist for generating low-immunogenicity therapeutic antibodies in dogs and cats, though limited annotation of their immunoglobulin genes and lack of unified ADA detection standards currently constrain development."
+  },
+  {
+   "pmid": "43078088",
+   "title": "Photothermal programming of CRISPR-Cas12a enables NIR-II imaging-guided LRRC15 editing for cancer and arthritis therapy",
+   "journal": "Cell Rep Med",
+   "date": "2026 Nov 24",
+   "doi": "10.1016/j.xcrm.2026.103183",
+   "authors": "Yang Z \u2026 Wang F",
+   "pubtype": [
+    "Journal Article"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43078088/",
+   "field": "Molecular Biology",
+   "score": 14,
+   "hits": [
+    "crispr"
+   ],
+   "why": "Photothermal-triggered CRISPR-Cas12a delivery enables NIR-II imaging-guided LRRC15 editing, achieving substantial tumor inhibition and cartilage protection in disease models."
+  },
+  {
+   "pmid": "43095159",
+   "title": "Advances and Challenges in Stem Cell-Derived Liver Organoid Research: From Developmental Biology to Translational Applications",
+   "journal": "Stem Cells Int",
+   "date": "2026",
+   "doi": "10.1155/sci/8971230",
+   "authors": "Kim S \u2026 Moon SH",
+   "pubtype": [
+    "Journal Article",
+    "Review"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43095159/",
+   "field": "Cell Biology",
+   "score": 14,
+   "hits": [
+    "organoid"
+   ],
+   "why": "Liver organoid platforms show disease modeling and drug testing utility but require platform-specific benchmarking across developmental fidelity, functional maturity, controllability, and scalability to advance therapeutic transplantation."
+  },
+  {
+   "pmid": "43102786",
+   "title": "Long-Read DNA Sequencing Using Oxford Nanopore Technology",
+   "journal": "Methods Mol Biol",
+   "date": "2027",
+   "doi": "10.1007/978-1-0716-5711-9_6",
+   "authors": "Pullarkat S \u2026 Yeung CCS",
+   "pubtype": [
+    "Journal Article"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43102786/",
+   "field": "NGS / Genomics",
+   "score": 13,
+   "hits": [
+    "nanopore",
+    "long-read"
+   ],
+   "why": "Oxford Nanopore long-read sequencing enables profiling of repetitive genomic regions and complex features inaccessible to short-read methods in tumor analysis."
+  },
+  {
+   "pmid": "43086222",
+   "title": "Coevolutionary constraints of Zika virus nonstructural protein 5 replication and interferon antagonism activities",
+   "journal": "Nat Commun",
+   "date": "2026 Oct 28",
+   "doi": "10.1038/s41467-026-78902-1",
+   "authors": "Richardson RB \u2026 Evans MJ",
+   "pubtype": [
+    "Journal Article"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43086222/",
+   "field": "Virology",
+   "score": 12,
+   "hits": [
+    "interferon"
+   ],
+   "why": "Zika virus NS5 protein shows structural constraints where replication and interferon antagonism activities cannot be separated by single mutations, enabling design of attenuated vaccine candidates."
+  }
+ ],
+ "also": [
+  {
+   "pmid": "43100674",
+   "title": "Optimized garlic essential oil-based nanostructured lipid carriers as anti - Gammacoronavirus galli agent",
+   "journal": "Front Cell Infect Microbiol",
+   "date": "2026",
+   "doi": "10.3389/fcimb.2026.1951394",
+   "authors": "da Silva EF \u2026 Ribeiro LNM",
+   "pubtype": [
+    "Journal Article"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43100674/",
+   "field": "Virology",
+   "score": 10,
+   "hits": [],
+   "why": "Garlic essential oil-loaded nanostructured lipid carriers demonstrate antiviral activity against Gammacoronavirus galli in cell culture with acceptable biocompatibility."
+  },
+  {
+   "pmid": "43099024",
+   "title": "Tree shrew more closely recapitulates primate spermatogenesis than the mouse in cross-species single-cell transcriptomic analyses",
+   "journal": "Nat Commun",
+   "date": "2026 Oct 29",
+   "doi": "10.1038/s41467-026-77781-w",
+   "authors": "Lin HJ \u2026 Zheng P",
+   "pubtype": [
+    "Journal Article"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43099024/",
+   "field": "Molecular Biology",
+   "score": 12,
+   "hits": [
+    "single-cell"
+   ],
+   "why": "Tree shrews recapitulate primate spermatogenic transcriptional landscapes better than mice, including genes lacking murine orthologs, establishing them as a complementary model for human male reproductive biology."
+  },
+  {
+   "pmid": "43087551",
+   "title": "Matrix Metalloproteinase Expression in Canine Cutaneous Mast Cell Tumours: Clinicopathological Associations and Prognostic Value of MMP-9",
+   "journal": "Animals (Basel)",
+   "date": "2026 Nov 13",
+   "doi": "10.3390/ani16223586",
+   "authors": "Prada J \u2026 Oliveira A",
+   "pubtype": [
+    "Journal Article"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43087551/",
+   "field": "Cell Biology",
+   "score": 14,
+   "hits": [
+    "mast cell",
+    "canine"
+   ],
+   "why": "MMP-9 expression levels correlate with aggressive features and survival outcomes in canine cutaneous mast cell tumors, offering complementary prognostic stratification beyond histological grade."
+  },
+  {
+   "pmid": "43087657",
+   "title": "Genetic Characterization of a Divergent FIV Strain Using Sanger, Nanopore and Illumina Sequencing",
+   "journal": "Animals (Basel)",
+   "date": "2026 Nov 20",
+   "doi": "10.3390/ani16223693",
+   "authors": "Facile V \u2026 Battilani M",
+   "pubtype": [
+    "Journal Article"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43087657/",
+   "field": "NGS / Genomics",
+   "score": 12,
+   "hits": [
+    "nanopore",
+    "illumina"
+   ],
+   "why": "Illumina sequencing outperforms Nanopore and Sanger for characterizing highly variable FIV env genes, with lower error rates and more conservative quasispecies estimates."
+  },
+  {
+   "pmid": "43071223",
+   "title": "CAR T-cell Therapy for Acute Myeloid Leukemia: Matching Target, Product and Treatment Context",
+   "journal": "Stem Cell Rev Rep",
+   "date": "2026 Nov 23",
+   "doi": "10.1007/s12015-026-11269-4",
+   "authors": "Su S \u2026 Xiao Y",
+   "pubtype": [
+    "Journal Article",
+    "Review"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43071223/",
+   "field": "Oncology",
+   "score": 10,
+   "hits": [],
+   "why": "CAR T-cell outcomes in AML depend jointly on target antigen distribution, construct design, and treatment context rather than target identity alone, with clinical responses varying widely despite identical targets."
+  },
+  {
+   "pmid": "43086829",
+   "title": "Multi-epitope vaccine candidate against Iranian canine parvovirus 2 variants: genetic characterization and immunoinformatics approach",
+   "journal": "BMC Vet Res",
+   "date": "2026 Sep 1",
+   "doi": "10.1186/s12917-026-05852-7",
+   "authors": "Khosravi M \u2026 Mohamadzadeh S",
+   "pubtype": [
+    "Journal Article"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43086829/",
+   "field": "Veterinary Medicine",
+   "score": 14,
+   "hits": [
+    "canine",
+    "vaccine"
+   ],
+   "why": "In silico modeling predicts strong binding between a computationally designed multi-epitope vaccine and canine MHC receptors, though experimental validation remains needed."
+  }
+ ]
+}
