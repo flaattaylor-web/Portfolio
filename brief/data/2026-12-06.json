@@ -1,0 +1,801 @@
+{
+ "issue": "12",
+ "date": "2026-12-06",
+ "window_label": "30 November \u2013 06 December 2026",
+ "generated": "2026-12-08",
+ "counts": {
+  "news": 551,
+  "papers": 232,
+  "clusters": 41,
+  "radar": 8
+ },
+ "picked": {
+  "buzz": [
+   {
+    "title": "FDA approves first drug for CNS lymphoma - STAT",
+    "clean": "FDA approves first drug for CNS lymphoma",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNS2t2TjctV2lqLW9oa0FtT0tURnBZT3JLZGQxeHBjd2lWQWRGaFdfNTFrTXdYZ2lCMWhHcXJxRXo2dnZtZW1YREZFaVhwRU45S0tqNnprRC14Vkd0cmVBQUhGYzRlcmFnaTRqbXpxUWNKTFNERzFvVDJTZnVVa1JyX3pLSWREbmc4aWczdHBubVRwbG5O?oc=5",
+    "source": "STAT",
+    "desc": " FDA approves first drug for CNS lymphoma &nbsp;&nbsp; STAT ",
+    "date": "2026-12-04",
+    "cat": "trials",
+    "n_outlets": 5,
+    "outlets": [
+     "Medscape",
+     "Memorial Sloan Kettering Cancer Center",
+     "Oncology News Central",
+     "Pharmacy Times",
+     "STAT"
+    ]
+   },
+   {
+    "title": "Uganda Launches First African Trial Of An MRNA Vaccine Against Bundibugyo Ebola - The Daily Scrum News",
+    "clean": "Uganda Launches First African Trial Of An MRNA Vaccine Against Bundibugyo Ebola",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdWd1VUVzdXduWEFfb0JNNzdzemNGUEo1M0pUSkVzWE1qelo2bm5Eb2pwekpfbFBDSVJNbzd5dlZhb3ZDTXp4SURPMXoxMFV5UGNZQm5QZEg4WDFHOTVFcUl5eW9LVzFITzJ2a3VnWVNjMENIck1QYXdXNnk3d08zYW1rMUNHdk5FUXJSVzR4OXUwYldWNHVYMmJ2NlJjMm5Jb3phZS03Um9oVS1jRmwzeEd4RWk?oc=5",
+    "source": "The Daily Scrum News",
+    "desc": " Uganda Launches First African Trial Of An MRNA Vaccine Against Bundibugyo Ebola &nbsp;&nbsp; The Daily Scrum News ",
+    "date": "2026-11-30",
+    "cat": "virology",
+    "n_outlets": 4,
+    "outlets": [
+     "Nilepost",
+     "The Daily Scrum News",
+     "The EastAfrican",
+     "allAfrica.com"
+    ]
+   },
+   {
+    "title": "Incyte Announces Positive Topline Results from Phase 3 Povorcitinib Trials in Prurigo Nodularis - Yahoo Finance",
+    "clean": "Incyte Announces Positive Topline Results from Phase 3 Povorcitinib Trials in Prurigo Nodularis",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPWUFaam5jUUNSWFVKT3ZRbjlfYm1NWlNudUNZbjl6SkY0RFVZMDZBdlNOVU5PNVpyRHJKWUZZeHcweEF4T0R2eWEtSE8wdE0zOWZubGRybU1vWXVzcTlMcmYwcXpVUHp4c1hSR2xXT1ZyLWl5S3BPemhuN191alMzUGo5aDd6TU9sYUcyV0hzNFZPX1I3cHp6czJBenZGUTBiY3hjeg?oc=5",
+    "source": "Yahoo Finance",
+    "desc": " Incyte Announces Positive Topline Results from Phase 3 Povorcitinib Trials in Prurigo Nodularis &nbsp;&nbsp; Yahoo Finance ",
+    "date": "2026-12-03",
+    "cat": "trials",
+    "n_outlets": 4,
+    "outlets": [
+     "Business Wire",
+     "Dermatology Times",
+     "HCPLive",
+     "Yahoo Finance"
+    ]
+   },
+   {
+    "title": "FDA approves higher 25-mg dose of Ozempic pill for type 2 diabetes - Managed Healthcare Executive",
+    "clean": "FDA approves higher 25-mg dose of Ozempic pill for type 2 diabetes",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZzlnakpxS1hQVzd1MlFDUEpzand3dnRwZU9KZDZlRjlHN1ZRQ3Ywa0NjS2h6LXdMSHRGYXNRM0xodHBIWEV0Yjhfa0pMaGtRVjVNR2V6bFJkenFDR1dmWm92UHR0V2xHNC11RHFnNUVFTy1pNE0wTWJlXzRFZVR3Nmt0YVNoZlRlc2lhTUlGNzFLemxYdS1SY3BZbWNQY0ZKOVZpSEhKR1JObWJKMmpLWnZCYlY?oc=5",
+    "source": "Managed Healthcare Executive",
+    "desc": " FDA approves higher 25-mg dose of Ozempic pill for type 2 diabetes &nbsp;&nbsp; Managed Healthcare Executive ",
+    "date": "2026-12-03",
+    "cat": "drugs",
+    "n_outlets": 4,
+    "outlets": [
+     "AJMC",
+     "Cardiovascular Business",
+     "Managed Healthcare Executive",
+     "Pharmacy Times"
+    ]
+   },
+   {
+    "title": "FDA approves Jyelei, interchangeable aflibercept biosimilar to Eylea | Eye Care Network - Modern Retina - Ophthalmology Times",
+    "clean": "FDA approves Jyelei, interchangeable aflibercept biosimilar to Eylea | Eye Care Network - Modern Retina",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWTFMR2FKTTE0eWJUSVl1NlB5SF9odmdUWDVyTnVKa0FWdjNLYjBra241N0FwWkRqZzZMbnlzc1V0VVJPS1NGMXRrTWd5STgzRjl0OWpCRi1PT0NYS0FHUFZlU0F0VnZZVnUyeHg1TVN4NUdQV0IzZVVJdGhLMzZVSU1LS3ZTV2piOUg4ZDB6a000NjVQeG9EMlJ1bUNMS0JLaWc?oc=5",
+    "source": "Ophthalmology Times",
+    "desc": " FDA approves Jyelei, interchangeable aflibercept biosimilar to Eylea | Eye Care Network - Modern Retina &nbsp;&nbsp; Ophthalmology Times ",
+    "date": "2026-12-04",
+    "cat": "drugs",
+    "n_outlets": 4,
+    "outlets": [
+     "BioPharm International",
+     "Ophthalmology Times",
+     "PharmExec.com",
+     "Yahoo Finance UK"
+    ]
+   },
+   {
+    "title": "FDA Approves Genentech\u2019s Gazyva for Systemic Lupus Erythematosus - Contract Pharma",
+    "clean": "FDA Approves Genentech\u2019s Gazyva for Systemic Lupus Erythematosus",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOYTBFdW9rMnZtZlZoNUdaQXFGanJXUTl2REFkQzZjOHpLWGtld2daQV9yOTM1M3RCZ3lRYldibjZWektjbFJ3ajJ4dzB6LWIwOEhFN0FKamhlbHZDSzFGLUE0bVhvMkRiM1FNXzBralpLZDBXQl8tVERURTZKQTV0TUZTVFVDbHRlUndGVm44ZE5YbmFBUWNUWTZTNHpZM00wckJ1ZGtfTWZJbzl3MFE?oc=5",
+    "source": "Contract Pharma",
+    "desc": " FDA Approves Genentech\u2019s Gazyva for Systemic Lupus Erythematosus &nbsp;&nbsp; Contract Pharma ",
+    "date": "2026-12-04",
+    "cat": "drugs",
+    "n_outlets": 4,
+    "outlets": [
+     "AJMC",
+     "Contract Pharma",
+     "HCPLive",
+     "Medscape"
+    ]
+   },
+   {
+    "title": "Illumina secures expanded FDA approval for TruSight\u2122 Oncology Comprehensive as a Companion Diagnostic for Eli Lilly's Retevmo - TradingView",
+    "clean": "Illumina secures expanded FDA approval for TruSight\u2122 Oncology Comprehensive as a Companion Diagnostic for Eli Lilly's Retevmo",
+    "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPMktYckljRUhnRFZZWi12UFJQUm1MQVdMSlhWN2V2SmFRYkowNVphQ0VVcFhLdFdyNXMtbElzVmV3MHpZa2pld0NPVXlRZk9NMUwxWVAyUmdRMUNPUm9sZUVxQmt6czlpVmcxYVNyRGJVRGl4TFZFUmhaMS15SGx2cHFIVVJpX1ItWDlZeXBpOFR3WUxMa0dJdkdscC1zVi1BZ19GcDBHdkc5RG1NbndWSnlfT1ZYUzV6eV9kdXJyY3BKaFpsYUFTMV9nS3hPSUZLVzEzcEhRTmZUYUpKMnRhb19fTEJxWUlLWms2RmFLREZqaWg0ZWl4M0dTWVZCS0QwbVhHTkdpZ1dlODBZX2FjODdVOA?oc=5",
+    "source": "TradingView",
+    "desc": " Illumina secures expanded FDA approval for TruSight\u2122 Oncology Comprehensive as a Companion Diagnostic for Eli Lilly's Retevmo &nbsp;&nbsp; TradingView ",
+    "date": "2026-12-02",
+    "cat": "ngs",
+    "n_outlets": 3,
+    "outlets": [
+     "CASRAI",
+     "Clinical Lab Products",
+     "TradingView"
+    ]
+   },
+   {
+    "title": "Ono Pharmaceutical's VELEXBRU wins FDA accelerated approval in primary CNS lymphoma - Mugglehead Investment Magazine",
+    "clean": "Ono Pharmaceutical's VELEXBRU wins FDA accelerated approval in primary CNS lymphoma",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNVmR6VHlnTk0tUFdYSWQ4RWExVHJSb1dhLVhhcEFYMTRTaWhwbmlETzJYWVBDdV9jYXZKOEx0M1p3LXNpNS1OZmpTVHRZWW9SYzFMTkNTOHVqQjk2bWFDQ3g0MUJmcmRNN01aREVCSlU2NFZFUHRJcE5lTDNuQVNXblI4M1oxdHJYNjF6Z2EyQWJiY2dHamgwRWZ2VQ?oc=5",
+    "source": "Mugglehead Investment Magazine",
+    "desc": " Ono Pharmaceutical's VELEXBRU wins FDA accelerated approval in primary CNS lymphoma &nbsp;&nbsp; Mugglehead Investment Magazine ",
+    "date": "2026-12-03",
+    "cat": "drugs",
+    "n_outlets": 3,
+    "outlets": [
+     "CancerNetwork",
+     "Mugglehead Investment Magazine",
+     "Neurology Advisor"
+    ]
+   },
+   {
+    "title": "FDA Approves Tirabrutinib as First Drug for Rare and Aggressive Brain Cancer, Primary CNS Lymphoma - Oncodaily",
+    "clean": "FDA Approves Tirabrutinib as First Drug for Rare and Aggressive Brain Cancer, Primary CNS Lymphoma",
+    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9ucXJkTmNJSVQzdHdfS0I0eTYwdzdIRnNVVGJreHRhVVFTdHBPVGxzbnJNcUtMMy01WU9BMWpBT2F2MXF6YWhZdFNYVlV2WXNYZ01qcFUzWUNLZUk4cXFJM1RJMGxiaXdQeHRJb1FsNngzcXNpRlJV?oc=5",
+    "source": "Oncodaily",
+    "desc": " FDA Approves Tirabrutinib as First Drug for Rare and Aggressive Brain Cancer, Primary CNS Lymphoma &nbsp;&nbsp; Oncodaily ",
+    "date": "2026-12-03",
+    "cat": "drugs",
+    "n_outlets": 3,
+    "outlets": [
+     "Eastern Shore Undercover",
+     "Oncodaily",
+     "WebMD"
+    ]
+   },
+   {
+    "title": "FDA Approves Higher-Dose 25mg Ozempic Tablet for Type 2 Diabetes - MPR - Medical Professionals Reference",
+    "clean": "FDA Approves Higher-Dose 25mg Ozempic Tablet for Type 2 Diabetes - MPR",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZGZNUlk3ekJBMkZqNF9DNWkwNGNndWFhcm5qUE1WdE1pd1hnb3VQcDIwN1RrM2xjbmVLY19waDJBZFotcHMyTjlFV1VGRzlyRlFTck92a1BhcFpsLTdaTzFkOGRHaXdSNkEwcWN4ZlRJb2w0S3kzZURpMlYtZzd3WTN3Z2NTcTVZR0NqSWZ5OVloZw?oc=5",
+    "source": "Medical Professionals Reference",
+    "desc": " FDA Approves Higher-Dose 25mg Ozempic Tablet for Type 2 Diabetes - MPR &nbsp;&nbsp; Medical Professionals Reference ",
+    "date": "2026-12-03",
+    "cat": "drugs",
+    "n_outlets": 3,
+    "outlets": [
+     "Drug Topics",
+     "Medical Professionals Reference",
+     "Medscape"
+    ]
+   }
+  ],
+  "funding": [
+   {
+    "title": "Crescent Biopharma raises $287.5M in public share offering - StreetInsider",
+    "clean": "Crescent Biopharma raises $287.5M in public share offering",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNcG02MmJSVUZvc19MdUZBcnJBTjJBXzFJZUZzdnVWOUtQZThmLWpvX1dxaTBMVW1Hd2c5akg0UHV4eFRtZXd2TVptWnFGWGVRLU96azI4dVZMVHVCRG9sYnVudXNrQU5mV0hQVWlNZWp4cUhkRDRQd0w5Y1ZlUXNJMEhESlBTdVRYMnZibzBmNXlQWGpGZXVMSFZmdEcxbXMwcEU0cWxFRU1FeklHRU5oUng1WUZuWGhDYVFtOFVB?oc=5",
+    "source": "StreetInsider",
+    "desc": " Crescent Biopharma raises $287.5M in public share offering &nbsp;&nbsp; StreetInsider ",
+    "date": "2026-12-04",
+    "cat": "funding",
+    "n_outlets": 2
+   },
+   {
+    "title": "Quantum BioPharma raises $1.73M in convertible debenture offering - Investing.com",
+    "clean": "Quantum BioPharma raises $1.73M in convertible debenture offering",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZ0pVYk5lMWVxbzVHYmswV1VtWmlzemZCSXVKblRjamFGcGZ6MF90dWpxT0R0eFJHOVduX25NOXFTQkFycFJ2cDk5dHk5YkJoOXNGMUNRU2JYWnduajY2RzVLWVk2YVduUHBleUlBSWQzWmFKWmFYNTFWLTJJV0J2WXlzYkkwUVB6ZWxhT0daYnliNUctOWVhY21iblFvMzhjMG1ZWnQxcUJTVUZCczVJTUFtU2ZydlJ2cEFkUw?oc=5",
+    "source": "Investing.com",
+    "desc": " Quantum BioPharma raises $1.73M in convertible debenture offering &nbsp;&nbsp; Investing.com ",
+    "date": "2026-12-05",
+    "cat": "funding",
+    "n_outlets": 2
+   },
+   {
+    "title": "14 of 15 South Korean pharma and biotech IPOs this year trade below offer price, down 49% on average - BigGo Finance",
+    "clean": "14 of 15 South Korean pharma and biotech IPOs this year trade below offer price, down 49% on average",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9oMHN3cEozc1pDem5HWE93cHhNaFJvZUV2Tl9YZkI5MGE1ZzdJTlVHWnRndldCRFVFb01pN0pyckF1b1hobkRkZjdWc1d5MkJZc3lTcmFqNXBEd2pKSExMVTloUkpBbWJkSHd0Q1lmdjRBOU92UEE?oc=5",
+    "source": "BigGo Finance",
+    "desc": " 14 of 15 South Korean pharma and biotech IPOs this year trade below offer price, down 49% on average &nbsp;&nbsp; BigGo Finance ",
+    "date": "2026-12-06",
+    "cat": "funding",
+    "n_outlets": 2
+   },
+   {
+    "title": "Fierce Biotech Fundraising Tracker '26: CatalYm raises $153M to race Pfizer; Alterome bags $140M series C - Fierce Biotech",
+    "clean": "Fierce Biotech Fundraising Tracker '26: CatalYm raises $153M to race Pfizer; Alterome bags $140M series C",
+    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWnNIYUVmZkJnUzFkM3dqNFpZaFZRRUdTUWNxb2lMeDY4NklMMGJobEM0NDU3LUQ2ZmRhYjNNaTlRM3N4MzZHOExoV3BGQXk1a1dKNDFHaHlrT0RZX3pYd0g0OVhlNnZobEtEdzBtLTh3ZnRsSWFpbGNjRVVpU1VIMA?oc=5",
+    "source": "Fierce Biotech",
+    "desc": " Fierce Biotech Fundraising Tracker '26: CatalYm raises $153M to race Pfizer; Alterome bags $140M series C &nbsp;&nbsp; Fierce Biotech ",
+    "date": "2026-12-02",
+    "cat": "funding",
+    "n_outlets": 1
+   },
+   {
+    "title": "Alterome banks $140M in search of a better KRAS drug - BioPharma Dive",
+    "clean": "Alterome banks $140M in search of a better KRAS drug",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQUm5HTk9yZjcydjlFTGtuLW9rN2JCY3pSam1yS3FXX1ZFXzJOLUtfd21iZVB1UV9YeWNPSkU1ZThHdG95WnBCQmNNbEpjV3dka0xrYWUxOEtrbk5Wa3JjTUx6elBDUWxEbWJVN2NDend0Q0ZnX0ZhNC11Q181ellFaWxrcVRDMTBteTRnVGl5VmpxeGhhR2c3dkdn?oc=5",
+    "source": "BioPharma Dive",
+    "desc": " Alterome banks $140M in search of a better KRAS drug &nbsp;&nbsp; BioPharma Dive ",
+    "date": "2026-12-02",
+    "cat": "funding",
+    "n_outlets": 1
+   }
+  ],
+  "mergers": [
+   {
+    "title": "Updated: Shionogi to buy out antifungal partner F2G for up to $1.55B - Endpoints News",
+    "clean": "Updated: Shionogi to buy out antifungal partner F2G for up to $1.55B",
+    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZTUxWGZDOUJnc1VvUXFKREl1Q3lIT3NhZDF4OTAyUU1XTW1OTzl4bXNDS1JPbm9kdDk4c3dMYWJ6NlNGT1VXN0paZUhsWWJaYXB4RVFNbEV5cDFmZFU4N2FUVy0tQ21JamRiNU9ZSHNvTmxKaU9IV3V5NWltWHk3cXJ0cDJNMG9YVVE?oc=5",
+    "source": "Endpoints News",
+    "desc": " Updated: Shionogi to buy out antifungal partner F2G for up to $1.55B &nbsp;&nbsp; Endpoints News ",
+    "date": "2026-12-01",
+    "cat": "mergers",
+    "n_outlets": 2
+   },
+   {
+    "title": "GreenMatter Biotech acquires 80% stake in BioLogiQ - Investing.com",
+    "clean": "GreenMatter Biotech acquires 80% stake in BioLogiQ",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaXE4eEZtdVVBN3lLUFRWTVEyVS1udTI2cVBVaEZzQUxJUTdab3NvQVVYVW13ek1weTZGVVlnR3F2cDZnLTlWRmp0bFBpM3hKRWowTTBlaTBVcTJCeUc3SU45dTJhejgyX216RUhselpXRm9SdWVWSGdYeFNHOGx4WUNfdXd6eHV2T1ppa3ZrdFhBNjJ3N1U0WFVZWUhBZUtOYU1JNm9HVVloQQ?oc=5",
+    "source": "Investing.com",
+    "desc": " GreenMatter Biotech acquires 80% stake in BioLogiQ &nbsp;&nbsp; Investing.com ",
+    "date": "2026-12-03",
+    "cat": "mergers",
+    "n_outlets": 2
+   },
+   {
+    "title": "Sanofi to buy Insmed for $41B in industry\u2019s largest acquisition in years - Endpoints News",
+    "clean": "Sanofi to buy Insmed for $41B in industry\u2019s largest acquisition in years",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOb2FsWkRQRGpoYkI3SUdUeEFXLWd2WlFzZGppd0Z6RUZDbFRwWHpqZzI3ekQ0cVM5MGsxekZ1NUdLTEFUM3FtWkc5UDNJcE1kZnVDTEJFR2M2TVpVUThSc2FqbUVEZWVlcUxXQ3RuVk9OUl9qb0FHaV9zS0FYVTM1Z2djT2lES3A2YklXNUhJUE5rQVU3akcyeEhR?oc=5",
+    "source": "Endpoints News",
+    "desc": " Sanofi to buy Insmed for $41B in industry\u2019s largest acquisition in years &nbsp;&nbsp; Endpoints News ",
+    "date": "2026-12-02",
+    "cat": "mergers",
+    "n_outlets": 1
+   },
+   {
+    "title": "Ono, Deciphera plot swift launch following 1st FDA approval for rare brain cancer - Fierce Pharma",
+    "clean": "Ono, Deciphera plot swift launch following 1st FDA approval for rare brain cancer",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQX01RZVk5M0tVNXpZSXBWUHJyekh5c0s0ZXlWakN2WXJCWkRiUlZUejBEd0VDQTNJWHlQNFVxMW11dVo0QTRMZ2N5bzlmb0c2dnhKZE5lX2l5d2ZPUVhwdmRYZHZJVmRfWWNaZVVWekljdFRkY1BOblRJVWs1MWhQUTRGVFVzWjN2ZmRmOFlvdEQ5ZlN3VGdadFRQSExiUXZscFNRY0g5VXFzUmFFNlgzX2NR?oc=5",
+    "source": "Fierce Pharma",
+    "desc": " Ono, Deciphera plot swift launch following 1st FDA approval for rare brain cancer &nbsp;&nbsp; Fierce Pharma ",
+    "date": "2026-12-04",
+    "cat": "mergers",
+    "n_outlets": 1
+   },
+   {
+    "title": "Lilly acquires Huntington\u2019s disease biotech in deal worth up to $725m - Life Sciences IP Review",
+    "clean": "Lilly acquires Huntington\u2019s disease biotech in deal worth up to $725m",
+    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQSS05eXpQUU9VTkdJS3FmcEVveFdKQ19qcldaOE5pVWRPLUpid2hqUmYyVnBCa3VES09iMWQ0TTJ2a0FySS1EZVdjZFVaUHQ5Y0ZSZmQyQ2NLWHFTcnl2WFRlMlczMVppMXNJeVF0TDhlNEdraHlnU1VOUE9lX2hpZG5YSnFobFdzZFM2U190ckRNb1hvWC12bUI3dUx4TDRwVzQxZVJhV3R2V0tCV2ZEUHBlaTUybnpCRncwakFUdVhkUGlhRTNyY1BPRWx2Z2s?oc=5",
+    "source": "Life Sciences IP Review",
+    "desc": " Lilly acquires Huntington\u2019s disease biotech in deal worth up to $725m &nbsp;&nbsp; Life Sciences IP Review ",
+    "date": "2026-11-30",
+    "cat": "mergers",
+    "n_outlets": 1
+   }
+  ],
+  "hiring": [
+   {
+    "title": "Step Pharma appoints Dr Sarah Holland as Chief Business Officer - Yahoo Finance",
+    "clean": "Step Pharma appoints Dr Sarah Holland as Chief Business Officer",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZWtqNktRVGN3Vld2QUdldUY4dmQ3WDNyZkQtT3FzVlprc0ROR1BCUXg2Qm16Z1hhVEZGTzlWbXVaVG1IWUg0UVpiOHRsZmZKTWMxOW1KOTQyWWp5NWtSdnhqZjYteGYxSEJKYjk3cVZMbDdJSWFIVWtObEd1bU8zWnVqVnpkVHRoZHZYem9fcEdHRmtQ?oc=5",
+    "source": "Yahoo Finance",
+    "desc": " Step Pharma appoints Dr Sarah Holland as Chief Business Officer &nbsp;&nbsp; Yahoo Finance ",
+    "date": "2026-12-02",
+    "cat": "hiring",
+    "n_outlets": 2
+   },
+   {
+    "title": "MycRx Pharma Appoints Lara S. Sullivan as CEO to Advance Cancer Drug Candidate - citybiz",
+    "clean": "MycRx Pharma Appoints Lara S. Sullivan as CEO to Advance Cancer Drug Candidate",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMWpwRF9CUy1FbUFOUG16aVdIRl83NE9yTWN6amlfN2V2aTNtSzJnelZpZnhhUWI2WEMwR2gzT2F2NlEzUmtsRHZ6M0UyeUo4X0ZadTVfVjg5TFNIRTVybWtTWDlRU3AxUzI5N0JLZDZyQkpEYjdOMjQtcE5MTHJkRGFiQ3kwVi01UHJtMWU4SF9ZYm4xbzJHRi1EUnRtcDhCRkRfT0gtbDJvSksxQjRkVmpCYlEwRXc?oc=5",
+    "source": "citybiz",
+    "desc": " MycRx Pharma Appoints Lara S. Sullivan as CEO to Advance Cancer Drug Candidate &nbsp;&nbsp; citybiz ",
+    "date": "2026-12-03",
+    "cat": "hiring",
+    "n_outlets": 2
+   },
+   {
+    "title": "Biopharma layoffs are easing, but will it last? - BioPharma Dive",
+    "clean": "Biopharma layoffs are easing, but will it last?",
+    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVzdlX0lxVl9yQWRoZWNKbFFEVG5lQTN1UHhmNVJ3Y0Rta1VMUFI2ZDZqS0JOckJqMDVwRkE3aVNzeWJUTmFOODBiVDdSOGZ2b1o5TXpNNG80aV9pVkVPV2RlZnRJTFk3SDRzTzZBWjhBNl9UU2dYc3BIWThQN0ozWXJOdm9RbTNNZlow?oc=5",
+    "source": "BioPharma Dive",
+    "desc": " Biopharma layoffs are easing, but will it last? &nbsp;&nbsp; BioPharma Dive ",
+    "date": "2026-12-01",
+    "cat": "hiring",
+    "n_outlets": 1
+   },
+   {
+    "title": "Fierce Biotech Layoff Tracker 2026: Ardelyx trims 20% of staff; Novo shrinks Denmark-based team - Fierce Biotech",
+    "clean": "Fierce Biotech Layoff Tracker 2026: Ardelyx trims 20% of staff; Novo shrinks Denmark-based team",
+    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE54YTd6U0Z6bkhSVmR3cEFEd2lESjRaQjRpZU1paTR6T1dmQjVJTFJETkd3UXNSaGdja1NQbDFocDVaZHV0M0NyRThZT2REM1RWYldvMTJQanRiYS00NzEzVTB1Njl1bEpOQ19ST0x6cmUzTlRKZ2pOZDQtNnI?oc=5",
+    "source": "Fierce Biotech",
+    "desc": " Fierce Biotech Layoff Tracker 2026: Ardelyx trims 20% of staff; Novo shrinks Denmark-based team &nbsp;&nbsp; Fierce Biotech ",
+    "date": "2026-12-02",
+    "cat": "hiring",
+    "n_outlets": 1
+   },
+   {
+    "title": "Ardelyx cuts 20% of staff in $60M reorg as it doubles down on Ibsrela - Fierce Pharma",
+    "clean": "Ardelyx cuts 20% of staff in $60M reorg as it doubles down on Ibsrela",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSTR4Umx6eWY0azZIX0lUNlcteXRITmtKQTgzTUo1bnZSTDdDRjFiTHdaQmUzS2hFODZKWEh3VjlsSzJiVTh3cFFXdkkyYlUxQ09vaXpSNTlzazlSb2pSSnAwbUszQ3ZrNlRBZUYzcjJrMVF2cERaUVZYTGdkbjdmQ1J0M3ZjVU1yd0pETXBkbE5FSDhLOVE?oc=5",
+    "source": "Fierce Pharma",
+    "desc": " Ardelyx cuts 20% of staff in $60M reorg as it doubles down on Ibsrela &nbsp;&nbsp; Fierce Pharma ",
+    "date": "2026-12-03",
+    "cat": "hiring",
+    "n_outlets": 1
+   }
+  ],
+  "trials": [
+   {
+    "title": "Epilepsy med from Lundbeck\u2019s $2.5B buyout of Longboard reduces seizures in phase 3 - Fierce Biotech",
+    "clean": "Epilepsy med from Lundbeck\u2019s $2.5B buyout of Longboard reduces seizures in phase 3",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSUFnSC13YWRhTjdXdDhITndnRk8yRkNrUTRvQmZURWthWUxZMzFKY19yVGN4dVByVWY2bjZPOFRkcHhJeHY1ZWljVkFtdmZRdkVhNkUtRVpmN0FTd0t5T1dSNEY3QnJIOXFCbG9ISFF3dENFLVFxbU5Idk1tSlpZLWotQzM1Q2pmNVBPY1ZzSUtrNk9aY3NJRGRHdW9UdHFMbGJlNTIzZTZjN3dORUZvQVZ4QmY?oc=5",
+    "source": "Fierce Biotech",
+    "desc": " Epilepsy med from Lundbeck\u2019s $2.5B buyout of Longboard reduces seizures in phase 3 &nbsp;&nbsp; Fierce Biotech ",
+    "date": "2026-12-01",
+    "cat": "trials",
+    "n_outlets": 2
+   },
+   {
+    "title": "Lundbeck moves migraine drug bocunebart into Phase 3 - MedWatch",
+    "clean": "Lundbeck moves migraine drug bocunebart into Phase 3",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5JZ1VPejQxRWJRRzNHT3NHSDZzNXhWc01rWEI2c2V5X09LT0tvd2MxMTdVUG1yZl9GaTRXbTFZWXRMd1RqdTJtSWNubkJaTU9feXJIdDQtSkg4dnludThpelRteW9WVGlBNWF3cklYOA?oc=5",
+    "source": "MedWatch",
+    "desc": " Lundbeck moves migraine drug bocunebart into Phase 3 &nbsp;&nbsp; MedWatch ",
+    "date": "2026-12-03",
+    "cat": "trials",
+    "n_outlets": 2
+   },
+   {
+    "title": "Phase 1 trial starts dip as China attains \u2018dominant position\u2019 for clinical studies: report - Fierce Biotech",
+    "clean": "Phase 1 trial starts dip as China attains \u2018dominant position\u2019 for clinical studies: report",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOb3VNRVU1RGZoRVZ5SlJLVXRmT3JqSGlvTC1od3N2cXo1RVdWRmR5TzJxU2VPeUdwYjc0am9oay1VUXRsQjNqd00zSXcwYkVIUnJpS3dZbEhXV2lwYk11NjhKOWs2R293S0tXU2tNRkRncjJOdVY0VEZ6a29wdmJ5V0VEdy1GMVNZZ0VtSVE0Mlp2aDRTYnl5SzhXTVFBSEw3QWc?oc=5",
+    "source": "Fierce Biotech",
+    "desc": " Phase 1 trial starts dip as China attains \u2018dominant position\u2019 for clinical studies: report &nbsp;&nbsp; Fierce Biotech ",
+    "date": "2026-11-30",
+    "cat": "trials",
+    "n_outlets": 1
+   },
+   {
+    "title": "Summit\u2019s ivonescimab beats Keytruda combo in global lung cancer trial with 30% progression or death benefit - Fierce Pharma",
+    "clean": "Summit\u2019s ivonescimab beats Keytruda combo in global lung cancer trial with 30% progression or death benefit",
+    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQdHJzdENWVWR0NDZvd0ZqSEJOdWpidDc0b2h4VVpZWmg3RVNIXzhRaVU3TTF3SWV1VGNKNVRJQmFrYXZmSXF1bUdQaUdZWmgzTzN2UjRtLTA0azdlR2xrZFozd2R3UkxDRFhrbFc5aW5yNm5kLURwS01SYWNqVlBRLXlVXzZEWFY0elFPbzU5WTZJREdVbXhYd2dJcmRUWE12TkFEci1EaTZfdThiUkVWNFdrN2dXc21NLTRYdUx4Y2hCUQ?oc=5",
+    "source": "Fierce Pharma",
+    "desc": " Summit\u2019s ivonescimab beats Keytruda combo in global lung cancer trial with 30% progression or death benefit &nbsp;&nbsp; Fierce Pharma ",
+    "date": "2026-11-30",
+    "cat": "trials",
+    "n_outlets": 1
+   },
+   {
+    "title": "Zenas\u2019 BMS-partnered autoimmune antibody fails phase 2 lupus trial - Fierce Biotech",
+    "clean": "Zenas\u2019 BMS-partnered autoimmune antibody fails phase 2 lupus trial",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSlJydlFHYXZQbWJsamEwMmF0dGdNeEpsMzBMY2ZWemlNdjVhZ2NhZkI5MmFJNG5NaXdYdjFSOXdPbkNNa3lGczF4UkJuTV85dy1LQ1BNWVAxakhySUhNM0VfbjZQZTJLeXViMnRmV01KaWFoQUhiLWlfalc0T3hzZWU2b3B6OVJpbWd6bXdTaWdUZjd1MXpxNXRmNE1fVjYwTDJvMFpn?oc=5",
+    "source": "Fierce Biotech",
+    "desc": " Zenas\u2019 BMS-partnered autoimmune antibody fails phase 2 lupus trial &nbsp;&nbsp; Fierce Biotech ",
+    "date": "2026-11-30",
+    "cat": "trials",
+    "n_outlets": 1
+   }
+  ],
+  "drugs": [
+   {
+    "title": "Roche wins FDA approval for Gazyva to treat the most common form of lupus - STAT",
+    "clean": "Roche wins FDA approval for Gazyva to treat the most common form of lupus",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPWkFDZWszOUZLQnFERmIxU0w1eURjUE5xb1RFaEtLbUVLM0dhYkdCQ2NwbUFmRnNJRnluLXpzeTlFLWo4TlhJdS1SV0tPeFh4azMxVDYxWTY5bTdkUGxfZXltRmF0OGdRWnE5V2U2Q2JTdC1LTnBRSXFYb1BCWFRKSi1kWGRTSWRmTEx4YlBsNA?oc=5",
+    "source": "STAT",
+    "desc": " Roche wins FDA approval for Gazyva to treat the most common form of lupus &nbsp;&nbsp; STAT ",
+    "date": "2026-12-04",
+    "cat": "drugs",
+    "n_outlets": 3
+   },
+   {
+    "title": "FDA Grants Accelerated Approval to Tirabrutinib for R/R PCNSL - Targeted Oncology",
+    "clean": "FDA Grants Accelerated Approval to Tirabrutinib for R/R PCNSL",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPRlNpSVJCNUhiTG9oV1UyZGZuV1phWmxKMVltSTlkSUswYng0RGxiRnpZcEY2NUZ0enFrSk1nWWx5dFhFcmNsZjdsdFlTal91RVEydDBUYTJheldWYm9Ndk9YRUY4RElDRUNWSFZMM1R1YjhDeHlDTmlTcG1NcktZNS1EM3pIenlicjVKYWlaR0dmdjJSLWJGN1N2OUE?oc=5",
+    "source": "Targeted Oncology",
+    "desc": " FDA Grants Accelerated Approval to Tirabrutinib for R/R PCNSL &nbsp;&nbsp; Targeted Oncology ",
+    "date": "2026-12-03",
+    "cat": "drugs",
+    "n_outlets": 3
+   },
+   {
+    "title": "FDA approves tirabrutinib for R/R PCNSL - Lymphoma Hub",
+    "clean": "FDA approves tirabrutinib for R/R PCNSL",
+    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQSEk2LV80a19idFNkVmpXVllJTGhXZ1gzOTNKNG9Xc1dGUE5Panl5MVJoQVdCX2NlbFZPQ0hFZkZ6YVZOUDg1LVh4OElmYzRURnVoSzViWnhva2NjY0VIZmlOcXRoeUlOcjlfN3I5cjlxa3dHZHRaUjJ5RmJudU1SOVR2ZGZqRHVIZ0E?oc=5",
+    "source": "Lymphoma Hub",
+    "desc": " FDA approves tirabrutinib for R/R PCNSL &nbsp;&nbsp; Lymphoma Hub ",
+    "date": "2026-12-03",
+    "cat": "drugs",
+    "n_outlets": 3
+   },
+   {
+    "title": "Abbott gets FDA approval for next generation AFib Amulet 360 device - Fierce Biotech",
+    "clean": "Abbott gets FDA approval for next generation AFib Amulet 360 device",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWExmcWFFOC1heWZNZ3NtaGZIcjhlVy0yYUhBNG1rNFFod0s1TDN1YXhrRHVES3A0U3hhdnNjbE11Tm5FWHBwOWx5NUliaGh5MVU5UUxVTU0zcmZBT3N1TV91cG1pQjVlNXBvTmx4bTRrOHNyVElBaFdsNHh3T29jQ0pnN3FSWWdmTWc4YkcxRkVJRXF5VV82VG94SjFBTDZuS09v?oc=5",
+    "source": "Fierce Biotech",
+    "desc": " Abbott gets FDA approval for next generation AFib Amulet 360 device &nbsp;&nbsp; Fierce Biotech ",
+    "date": "2026-12-03",
+    "cat": "drugs",
+    "n_outlets": 2
+   },
+   {
+    "title": "FDA approves Boston Scientific\u2019s coronary disease device - Fierce Biotech",
+    "clean": "FDA approves Boston Scientific\u2019s coronary disease device",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZ2tqOUtfbF9tZkQyelZueWlEbGdkbUtwLUpfdDdIemwyMGRVWDdUNFlfNGR2VkNhWHVGcUdjRnphM1ZDUzhKQ3lQd1hITTJrekptT3hLZGVtVmFGb1pjN0tLU3JkTmpUTXRHNEpDZDloTkFRYUdOM2VBU1ljc0htZWpmcTI4RmZrRG1wUVZaQmhlenZ3NVowbA?oc=5",
+    "source": "Fierce Biotech",
+    "desc": " FDA approves Boston Scientific\u2019s coronary disease device &nbsp;&nbsp; Fierce Biotech ",
+    "date": "2026-12-04",
+    "cat": "drugs",
+    "n_outlets": 2
+   }
+  ],
+  "academia": [
+   {
+    "title": "Tufts Medicine researchers receive $14 million in new NIH funding - The Tufts Daily",
+    "clean": "Tufts Medicine researchers receive $14 million in new NIH funding",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOanJ0OHF1VXdSMTctYVR0ejEySTdZVlk2d3RLVllFOE10VnNtbnFiY0xaV0dVdl9RQ2M2ZkZvbUpCdDVCN1A4cFhVa05ZcUpPUFNvTVVTRUgzTWJ2X0cwUWZRODFJYUw1YzNzeGJsZWJFX013LWJYNkw4STU2R2NpamNLQ1E3QjBCQXgzZFJRelBONTctRGRFZnc1Sk1YLW44eDZYUW9sa3AtTHc?oc=5",
+    "source": "The Tufts Daily",
+    "desc": " Tufts Medicine researchers receive $14 million in new NIH funding &nbsp;&nbsp; The Tufts Daily ",
+    "date": "2026-12-01",
+    "cat": "academia",
+    "n_outlets": 2
+   },
+   {
+    "title": "Delaware State University awarded $10 million Department of Defense grant - CoastTV",
+    "clean": "Delaware State University awarded $10 million Department of Defense grant",
+    "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQbkMyRVNIZGg4bHozRlAyWDNFdmVWNUFPWHJfWlNxMHFXdjNhdE1hSzh0SEdPblcwU3VKRTdIUER4TF9kRlI4VWxXMld1RUM1OXEwRG5uODhFOUJWVVB2YXJva1l0T2VXVjdCUnd4UDgyVHE5WDlMcE1ycHFRS0FxamNneDlWRmJuUkhpLXdHT2gxSFV0SWx0dlY4cW93R1lCTXRLdXlxb3E1YldBajJiTEpqdVB5dzRhd1VmSEFKZ3JGTDdLSVhCdUU0dW9CQU5UTU5LbGViNUVTLW81Y2Q0am9acFo0UQ?oc=5",
+    "source": "CoastTV",
+    "desc": " Delaware State University awarded $10 million Department of Defense grant &nbsp;&nbsp; CoastTV ",
+    "date": "2026-12-04",
+    "cat": "academia",
+    "n_outlets": 2
+   },
+   {
+    "title": "Iowa State University | Research, Land-Grant, Education - Britannica",
+    "clean": "Iowa State University | Research, Land-Grant, Education",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5mcU1INEdlRzFyeDJXNzd5Q3FKSmpTSHNOVDFXNjBTNDZwcXd2aFJxbXFmSUJoQXg5bERiTC1TcmlvVjRKUHJWZUd2U3pIWTlZZHVoTjBsZENrOGJzZkhiMFVHa2w?oc=5",
+    "source": "Britannica",
+    "desc": " Iowa State University | Research, Land-Grant, Education &nbsp;&nbsp; Britannica ",
+    "date": "2026-11-30",
+    "cat": "academia",
+    "n_outlets": 1
+   },
+   {
+    "title": "NIH Multi-Year Funding: Rules and Compliance Guide - CASRAI",
+    "clean": "NIH Multi-Year Funding: Rules and Compliance Guide",
+    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBMajRteDl1cW8wcVVDa2M5Mm4wZkNVWVN6VWhNVnFZRnNjb2FVMlBZSHBVNWRySTNNS2VIV3lQeGlnSzJOeXJHMlo5NWpTYk1kYjdXUGozdjN6QnJi?oc=5",
+    "source": "CASRAI",
+    "desc": " NIH Multi-Year Funding: Rules and Compliance Guide &nbsp;&nbsp; CASRAI ",
+    "date": "2026-11-30",
+    "cat": "academia",
+    "n_outlets": 1
+   }
+  ],
+  "platform": [
+   {
+    "title": "UK unveils five-year plan to tackle livestock vaccine shortages - FarmingUK",
+    "clean": "UK unveils five-year plan to tackle livestock vaccine shortages",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPOWZEVXBSbTBSTkJfZnV6VEsxUUxrNnRheGhNVVM0c004RjZ0Z1lnNElYTUlBYWJSQWI4MEhqY3k5WGUybC0xQ1dBX2tzRE9lazBXRmZydTZEcmJzTklnTVFrTXB4Tk9QbVJpSjBMeGFnMlFjNm9VdE9RVU9sVkJFOVd2eUVRV0FFd1hqSWZXcFZIdHJUYlROakRkb1V5X1lMOHNjMFg0YWI?oc=5",
+    "source": "FarmingUK",
+    "desc": " UK unveils five-year plan to tackle livestock vaccine shortages &nbsp;&nbsp; FarmingUK ",
+    "date": "2026-12-01",
+    "cat": "vet",
+    "n_outlets": 3
+   },
+   {
+    "title": "High-level action plan published to improve UK veterinary vaccine availability - GOV.UK",
+    "clean": "High-level action plan published to improve UK veterinary vaccine availability",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWnplbWg0NURfbkdsUHBSQTBpUVFaNHEtUXJaN19yMF95cDF3ZlZsRkpvZUk5Z25QTEFEZ0JuQk9vZ3FORFV0UVZZTUFZQUtmR3JVWi1nSGFDMXkyNVpZZHdyb0FsZkM0S3AzdUJEWXpCOE83MjROUV8wblNWUlREYXNjRTFMb1VFbHRwN3JLeDFwUXgyc1dqMzhURDFkak9NY2xOWl83TDBmMGFfdG5mUEFBTQ?oc=5",
+    "source": "GOV.UK",
+    "desc": " High-level action plan published to improve UK veterinary vaccine availability &nbsp;&nbsp; GOV.UK ",
+    "date": "2026-11-30",
+    "cat": "vet",
+    "n_outlets": 2
+   },
+   {
+    "title": "Government veterinary drugs, vaccines seized from medical shop in Suryapet - The Hindu",
+    "clean": "Government veterinary drugs, vaccines seized from medical shop in Suryapet",
+    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQMFc1dmRCZzM3eXRaM2hYUnNZbDR5TWJra1lhZEgxeW9jT1Rub2I4Qk82Rm9CR29GbFV4SjJGNkxYOGpnZjV3Z0FLcFRoZXZ4R0lEcDhmSHkxZTBHTWpQQjVSNjZNTDB2QW9fQUZxRzRhMS03LWE5Vms3emRlV3J2d3JILV9la1VzWUxZZzEyc0xCVGdVdzN2RzhnWmppbENhU19Db09HOTBvSmNsbzZDaDdVQnRqV1l6UDdJNDZfYk5QQlYxUkp3bFpFakRTcEZ3a1REN0NrQjR5d9IB4AFBVV95cUxPVDBlbVg4R1RXZzZQd0Jsa3pid1NVTndzMW1YOElqTkdUdXQxaWdxbDZlNnpFRENCM21wdkNLYjJLUkpzaFF2emtJVHlvaEh1OE9qc3BoRzRyb3RPazMtdkdHQkZFTjAxUVdtVlFnYmZSRGdLY0htc09EdVVpZzc0b0tqMTN1eDk4QjFMSUl4dXRpWXU4ZmhmelFoVnZKVS1wN1JiYkkwOWRTUnRXNXp6WjE2ZlNOOVZ1MVg4bVU3S3JJTmVVOVBMMmx6X2dmWUJaMk9hRWhIRUI1clN4aTlldg?oc=5",
+    "source": "The Hindu",
+    "desc": " Government veterinary drugs, vaccines seized from medical shop in Suryapet &nbsp;&nbsp; The Hindu ",
+    "date": "2026-11-30",
+    "cat": "vet",
+    "n_outlets": 2
+   },
+   {
+    "title": "Elanco Animal Health Stock Price Forecast. Should You Buy ELAN? - StockInvest.us",
+    "clean": "Elanco Animal Health Stock Price Forecast. Should You Buy ELAN?",
+    "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9YcmpWeDRTdXpDTjNCUUhjVG8xVGdPVVhJbEFKOUNIQk1zdEJySFVuUHlUYnBBZnRPTHIxU1Z0Mkh6Uk5BbmxvbA?oc=5",
+    "source": "StockInvest.us",
+    "desc": " Elanco Animal Health Stock Price Forecast. Should You Buy ELAN? &nbsp;&nbsp; StockInvest.us ",
+    "date": "2026-12-01",
+    "cat": "vet",
+    "n_outlets": 2
+   },
+   {
+    "title": "Zoetis launches Vetscan OmniMax veterinary chemistry platform - Investing.com",
+    "clean": "Zoetis launches Vetscan OmniMax veterinary chemistry platform",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZWozX2VEQm80VjRjQXhXUHJ5NC0tRzgyb3NjMkl1bG10endyS21WVDRpRVZhcFo5TmFsX1JPUzZvV2c5UlFHWW5DdXF5bWFmeG1OWFJtYXpmS0pYUC1CU3Q2allrR0JoQ3JVQnBSdnVXTXE1Vmx0em1mMEVTMElhNmV2Sk1BNzFwUndzZFJvb0RpLWU0RWozbWlselVHSXNqdEZUSktIT0dFNVZWdnlpRTg3UlI2MHo0blE?oc=5",
+    "source": "Investing.com",
+    "desc": " Zoetis launches Vetscan OmniMax veterinary chemistry platform &nbsp;&nbsp; Investing.com ",
+    "date": "2026-12-01",
+    "cat": "vet",
+    "n_outlets": 2
+   }
+  ]
+ },
+ "radar": {
+  "Merck": [
+   {
+    "title": "Novocure And Merck Complete Enrollment In Phase 3 KEYTRUDA Study For Newly Diagnosed GBM - Nasdaq",
+    "clean": "Novocure And Merck Complete Enrollment In Phase 3 KEYTRUDA Study For Newly Diagnosed GBM",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTU9XY0J2ZVZER05KUzhjYUN5N2RNYkVyNFlyNWRfY21tc1FqaVZxakE5bm9DOXVFdzdzTDQwbGxJWWhFMVRoRjVQYTRidlMxSDVrNjZuNkJoNU1KVjlpaHlkSGJUTG1nWHZJRkVpUnIzOUxEOEw4M1ZpaHhXeDZTdGtXeDJteDYydUUyTGtveTBULUxMMGtpNzdzZVh6ZG1ycnlXczVYQnBfdGdtRE5NcmRTRQ?oc=5",
+    "source": "Nasdaq",
+    "desc": " Novocure And Merck Complete Enrollment In Phase 3 KEYTRUDA Study For Newly Diagnosed GBM &nbsp;&nbsp; Nasdaq ",
+    "date": "2026-12-03",
+    "cat": "trials"
+   },
+   {
+    "title": "Merck Stock (NYSE:MRK): Inside Its Oncology, Vaccine and Animal Health Operations - Kalkine Media",
+    "clean": "Merck Stock (NYSE:MRK): Inside Its Oncology, Vaccine and Animal Health Operations",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNc1gwc25vQnd1RVZyTGRld1pSRnNqUmhTLUROTDVISzJhQ2RDZDByT2Zud3doMldfOWZlS0VkOS1RV1ZvY2VfQ29LeEQ1anlRSmlPZG5FaGptWjZsNjM5cGhEWGpzMXd0b0FaRUhBbi1PY2J1cGhKVVdUUU8zSi1hNmxNZS1BMW9hT0hNVFk4S2tXQUFHNEJzQTlYQ29pX0o3SHp3N0tZWFdQT0pNeWRvYTFfZjZhc1NMaUFjTGZpdw?oc=5",
+    "source": "Kalkine Media",
+    "desc": " Merck Stock (NYSE:MRK): Inside Its Oncology, Vaccine and Animal Health Operations &nbsp;&nbsp; Kalkine Media ",
+    "date": "2026-12-03",
+    "cat": "vet"
+   },
+   {
+    "title": "Merck names global commercial lead Gozde Gulluoglu as new India MD - ETPharma",
+    "clean": "Merck names global commercial lead Gozde Gulluoglu as new India MD",
+    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNVEJrREVOZmF4c2pQd1FPYUpwRWd6aGlrUkJOQk5PSmtXYUlhWFE3Y040X1V2aGtQSVJlOWRMY3FiVVVncGtwQXFaZ0hDZ1hKREFqQldNREdHN2tsZGJKbWtLRWZaUF9CazlZRUZwcGJ5alFWNXZQcFZGZWdaZEFrRnhGaUZRZFp5SkxJdzZvOVdIWlRSSktRcUFVc3hCbXBQVUJjazdwbWpSbzMxdWFoc000QWY5Z2lrN3hqSXBDV3BMZDNwRTdWeEhId3AzOVd5QjFTcXFIUFfSAd4BQVVfeXFMUFJ0MVF1MHNYRU0wNUhqNjlrQkNwT2d4RWZ0bnJvbUZxVkxwQ1U2U3g0OXN4RkxESU5mTnpqNzNNX3F4bGZRLWI0T211eS0yVlJqckpIdTJad0o2T1dYWkxyVU4zWDdSZDQ1YWdwN3BrMEdsWDBTTWN0YmU4QjJjYzFUdk9jN1J5X3BzdWhFVzBhUG5hVHRvSG5Vckdjb2M1ZV9OQVpnUGNHNGpHMEYyWW1YSi1CeVQ5R00zU0ZzSFZhRXdEUGVrZkpBUEZlcVEtQThNRU5qemJXbmRUVy1B?oc=5",
+    "source": "ETPharma",
+    "desc": " Merck names global commercial lead Gozde Gulluoglu as new India MD &nbsp;&nbsp; ETPharma ",
+    "date": "2026-12-02",
+    "cat": "hiring"
+   }
+  ],
+  "Pfizer": [
+   {
+    "title": "CatalYm Collects \u20ac140M to Keep Pace With Pfizer in Race for First Cancer Cachexia Drug - MedCity News",
+    "clean": "CatalYm Collects \u20ac140M to Keep Pace With Pfizer in Race for First Cancer Cachexia Drug",
+    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBwbmp6M3dTM3RVY0p1MWRMcUpqNzBKMnJvWnZZZl9MTkEtQnMzeFBwRHJhMVJlWmYxR2xVRVNEZEdpekswdWhITlQ5R09RWVdBUC1adEY5ajNsV2hheHVLeGJCTkJQck00d1NNVExJV2tKVTJaRFJDOFF4NVlfWDg?oc=5",
+    "source": "MedCity News",
+    "desc": " CatalYm Collects \u20ac140M to Keep Pace With Pfizer in Race for First Cancer Cachexia Drug &nbsp;&nbsp; MedCity News ",
+    "date": "2026-12-06",
+    "cat": "onco"
+   },
+   {
+    "title": "Fierce Biotech Fundraising Tracker '26: CatalYm raises $153M to race Pfizer; Alterome bags $140M series C - Fierce Biotech",
+    "clean": "Fierce Biotech Fundraising Tracker '26: CatalYm raises $153M to race Pfizer; Alterome bags $140M series C",
+    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWnNIYUVmZkJnUzFkM3dqNFpZaFZRRUdTUWNxb2lMeDY4NklMMGJobEM0NDU3LUQ2ZmRhYjNNaTlRM3N4MzZHOExoV3BGQXk1a1dKNDFHaHlrT0RZX3pYd0g0OVhlNnZobEtEdzBtLTh3ZnRsSWFpbGNjRVVpU1VIMA?oc=5",
+    "source": "Fierce Biotech",
+    "desc": " Fierce Biotech Fundraising Tracker '26: CatalYm raises $153M to race Pfizer; Alterome bags $140M series C &nbsp;&nbsp; Fierce Biotech ",
+    "date": "2026-12-02",
+    "cat": "funding"
+   },
+   {
+    "title": "CatalYm raises $153M to race Pfizer for oncology opportunity - Fierce Biotech",
+    "clean": "CatalYm raises $153M to race Pfizer for oncology opportunity",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPeHk1ZHdEaHJ0ZHZZYktQRFFvTkw1aHBQSExnSkpGXzRSQ3ZkVTRqcUdIczFsZDJzZGxUanRtaFp0Y0JlVFpPTXJJdFBHQ1BNTjI2VEl0ZzNMSnBDQ0l6b25uX0xwVDcxc0taQTE4c2NLcEZLZENQN0JNSHd3M1kwemRfUzk1VzVldktySkFMNDRadm1o?oc=5",
+    "source": "Fierce Biotech",
+    "desc": " CatalYm raises $153M to race Pfizer for oncology opportunity &nbsp;&nbsp; Fierce Biotech ",
+    "date": "2026-12-02",
+    "cat": "funding"
+   }
+  ],
+  "Insmed": [
+   {
+    "title": "Sanofi to buy Insmed for $41B in industry\u2019s largest acquisition in years - Endpoints News",
+    "clean": "Sanofi to buy Insmed for $41B in industry\u2019s largest acquisition in years",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOb2FsWkRQRGpoYkI3SUdUeEFXLWd2WlFzZGppd0Z6RUZDbFRwWHpqZzI3ekQ0cVM5MGsxekZ1NUdLTEFUM3FtWkc5UDNJcE1kZnVDTEJFR2M2TVpVUThSc2FqbUVEZWVlcUxXQ3RuVk9OUl9qb0FHaV9zS0FYVTM1Z2djT2lES3A2YklXNUhJUE5rQVU3akcyeEhR?oc=5",
+    "source": "Endpoints News",
+    "desc": " Sanofi to buy Insmed for $41B in industry\u2019s largest acquisition in years &nbsp;&nbsp; Endpoints News ",
+    "date": "2026-12-02",
+    "cat": "mergers"
+   },
+   {
+    "title": "Sanofi's $41 Billion Insmed Bet, and the Washington Rule That May Not Stop Chinese Biotech Deals - BigGo Finance",
+    "clean": "Sanofi's $41 Billion Insmed Bet, and the Washington Rule That May Not Stop Chinese Biotech Deals",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9WZHZDX3VGV3dOTzFseW8yTlRWS0NxLU5vRUVRRGJRM2x4Ukx5amYyLWZkQTJDY1NRNmZOZ3NkYzBiQ294aXlSLVJPU2VGdEVhSFZ4WXlnSXM0Vms?oc=5",
+    "source": "BigGo Finance",
+    "desc": " Sanofi's $41 Billion Insmed Bet, and the Washington Rule That May Not Stop Chinese Biotech Deals &nbsp;&nbsp; BigGo Finance ",
+    "date": "2026-12-01",
+    "cat": "mergers"
+   }
+  ]
+ },
+ "top5": [
+  {
+   "pmid": "43138045",
+   "title": "Mutant Huntingtin disrupts global DNA methylation in human iPSC-derived cerebral organoids",
+   "journal": "Cell Rep",
+   "date": "2026 Dec 3",
+   "doi": "10.1016/j.celrep.2026.118447",
+   "authors": "Pushett A \u2026 Meshorer E",
+   "pubtype": [
+    "Journal Article"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43138045/",
+   "field": "Cell Biology",
+   "score": 17,
+   "hits": [
+    "organoid",
+    "methylation"
+   ],
+   "why": "Mutant huntingtin protein directly binds DNMT3B and causes CAG-repeat-dependent global DNA hypomethylation in developing neural tissue."
+  },
+  {
+   "pmid": "43139033",
+   "title": "A compendium of influenza virus host-dependency factors revealed by parallel CRISPR screening",
+   "journal": "Cell",
+   "date": "2026 Dec 4",
+   "doi": "10.1016/j.cell.2026.11.016",
+   "authors": "Rao VN \u2026 Heaton NS",
+   "pubtype": [
+    "Journal Article"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43139033/",
+   "field": "Virology",
+   "score": 14,
+   "hits": [
+    "crispr"
+   ],
+   "why": "Parallel CRISPR screening across diverse influenza strains identified dozens of previously unknown host factors required for viral replication and characterized strain-specific dependency patterns."
+  },
+  {
+   "pmid": "43140394",
+   "title": "A rapid and flexible method for long-read amplicon library preparation and sequencing",
+   "journal": "J Biomol Tech",
+   "date": "2026",
+   "doi": "10.7171/001c.173857",
+   "authors": "Wu LYA \u2026 Green SJ",
+   "pubtype": [
+    "Journal Article"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43140394/",
+   "field": "NGS / Genomics",
+   "score": 12,
+   "hits": [
+    "long-read",
+    "library prep"
+   ],
+   "why": "Adaptive PCR cycling in long-read amplicon sequencing produces higher pass-filter reads and alpha diversity compared to fixed-cycle protocols across diverse sample types."
+  },
+  {
+   "pmid": "43140845",
+   "title": "Advanced antibiotic-free episomal expression system for protein production using Komagataella phaffii",
+   "journal": "iScience",
+   "date": "2026 Dec 22",
+   "doi": "10.1016/j.isci.2026.118355",
+   "authors": "Weiss F \u2026 Glieder A",
+   "pubtype": [
+    "Journal Article"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43140845/",
+   "field": "Molecular Biology",
+   "score": 10,
+   "hits": [],
+   "why": "Episomal plasmids in K. phaffii now enable antibiotic-free protein production with improved plasmid stability and copy number through optimized selection markers and heterologous replication sequences."
+  },
+  {
+   "pmid": "43119547",
+   "title": "Liver metastasis model using spleen injection of MC38 cells",
+   "journal": "Methods Cell Biol",
+   "date": "2026",
+   "doi": "10.1016/bs.mcb.2026.06.001",
+   "authors": "Garc\u00eda-Fuentes R \u2026 Berraondo P",
+   "pubtype": [
+    "Journal Article"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43119547/",
+   "field": "Oncology",
+   "score": 10,
+   "hits": [],
+   "why": "Spleen injection of MC38 cells in C57BL/6 mice enables reproducible liver metastasis modeling through the portal circulation route for studying metastatic mechanisms and therapeutic interventions."
+  }
+ ],
+ "also": [
+  {
+   "pmid": "43108093",
+   "title": "Structure-guided mapping identifies a cryptic epitope targeted by synergistic nanobodies against canine parvovirus",
+   "journal": "Nat Commun",
+   "date": "2026 Nov 29",
+   "doi": "10.1038/s41467-026-79074-8",
+   "authors": "Wang J \u2026 Guo H",
+   "pubtype": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43108093/",
+   "field": "Virology",
+   "score": 14,
+   "hits": [
+    "canine"
+   ],
+   "why": "Structure-guided design of synergistic nanobodies targeting conserved CPV epitopes achieved viral clearance in both mouse and canine infection models, demonstrating a framework for broad-spectrum antiviral antibodies."
+  },
+  {
+   "pmid": "43127798",
+   "title": "The PeCOL4-PeHD5-PeFT Module Is Involved in the Timing of the Vegetative-to-Reproductive Transition in Passion Fruit (Passiflora edulis Sims.)",
+   "journal": "Plant Cell Environ",
+   "date": "2026 Dec 2",
+   "doi": "10.1111/pce.71096",
+   "authors": "Sun D \u2026 Zhou B",
+   "pubtype": [
+    "Journal Article"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43127798/",
+   "field": "Molecular Biology",
+   "score": 10,
+   "hits": [],
+   "why": "A PeCOL4-PeHD5-PeFT transcriptional module regulates the vegetative-to-reproductive transition timing in passion fruit, with PeCOL4 and PeHD5 directly activating the FT homolog PeFT."
+  },
+  {
+   "pmid": "43111542",
+   "title": "Chronic ER stress couples cellular senescence with pigment retention",
+   "journal": "Cell Mol Life Sci",
+   "date": "2026 Sep 9",
+   "doi": "10.1007/s00018-026-06389-6",
+   "authors": "Hwang S \u2026 Oh SH",
+   "pubtype": [
+    "Journal Article"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43111542/",
+   "field": "Cell Biology",
+   "score": 10,
+   "hits": [],
+   "why": "Chronic IRE1\u03b1-mediated ER stress simultaneously enhances melanin production and impairs lysosomal degradation of melanosomes in skin, explaining pigment retention in solar lentigines."
+  },
+  {
+   "pmid": "43128193",
+   "title": "Mechanics-Regulated Plasmonic Nanopore Entrapment for Label-Free Surface-Enhanced Raman Scattering Sensing and Machine-Learning-Driven Single-Cell Profiling",
+   "journal": "ACS Sens",
+   "date": "2026 Dec 3",
+   "doi": "10.1021/acssensors.6c03670",
+   "authors": "Zhan C \u2026 Yu L",
+   "pubtype": [
+    "Journal Article"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43128193/",
+   "field": "NGS / Genomics",
+   "score": 12,
+   "hits": [
+    "nanopore",
+    "single-cell"
+   ],
+   "why": "Mechanics-regulated plasmonic nanopore entrapment enables label-free SERS detection of single cells with spatial confinement of analytes, achieving >99.7% accuracy in cancer discrimination when paired with machine learning."
+  },
+  {
+   "pmid": "43119544",
+   "title": "Orthotopic ovarian cancer model using ID8.Vegf/GFP-Luc cells in female C57BL/6 mice",
+   "journal": "Methods Cell Biol",
+   "date": "2026",
+   "doi": "10.1016/bs.mcb.2026.09.002",
+   "authors": "Moreno-Luqui D \u2026 Aranda F",
+   "pubtype": [
+    "Journal Article"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43119544/",
+   "field": "Oncology",
+   "score": 10,
+   "hits": [],
+   "why": "Orthotopic implantation of ID8.Vegf/GFP-Luc cells enables longitudinal monitoring of ovarian tumor growth, angiogenesis, and peritoneal dissemination in immunocompetent mice via bioluminescence imaging."
+  },
+  {
+   "pmid": "43126874",
+   "title": "Cyclophosphamide chemotherapy induces early p53-directed cytotoxic gene expression changes in ovarian gonadotoxicity",
+   "journal": "Cell Death Discov",
+   "date": "2026 Dec 2",
+   "doi": "10.1038/s41420-026-03406-2",
+   "authors": "Hao X \u2026 Rodriguez-Wallberg KA",
+   "pubtype": [
+    "Journal Article"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43126874/",
+   "field": "Veterinary Medicine",
+   "score": 10,
+   "hits": [],
+   "why": "CPA-induced ovarian damage involves early p53-directed increases in apoptosis and DNA damage response genes alongside decreased autophagy gene expression."
+  }
+ ]
+}
